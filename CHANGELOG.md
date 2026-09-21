@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.18.4 - 2026-09-21
+
+- Moved `algorithmic-art` from the xopc application bundle into the official Store as an Experimental Design & Media Skill.
+- Added its generative-art scenario, bilingual catalog metadata, deterministic starter templates, 20 trigger fixtures, and five task fixtures.
+
 ## 0.18.3 - 2026-09-17
 
 - Polished the remaining Store category labels in English and Simplified Chinese, including development, design, AI agents, education, professional services, and life services.

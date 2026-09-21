@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "skill": "algorithmic-art",
+  "cases": [
+    { "id": "p1", "shouldTrigger": true, "prompt": "做一个可以调种子和粒子密度的生成艺术网页。" },
+    { "id": "p2", "shouldTrigger": true, "prompt": "Create an interactive generative-art study from this idea about tidal motion." },
+    { "id": "p3", "shouldTrigger": true, "prompt": "用确定性随机数生成一组每次都能复现的抽象图案。" },
+    { "id": "p4", "shouldTrigger": true, "prompt": "Build a parameter-driven canvas artwork with PNG export." },
+    { "id": "p5", "shouldTrigger": true, "prompt": "把风、张力和纸张纤维转成一套算法视觉规则。" },
+    { "id": "p6", "shouldTrigger": true, "prompt": "Make a browser-based generative system where controls change the composition rather than only its colors." },
+    { "id": "p7", "shouldTrigger": true, "prompt": "为这个展览做一个可重复生成、可以切换 seed 的互动视觉作品。" },
+    { "id": "p8", "shouldTrigger": true, "prompt": "Explore several seeded variations of this flow-field artwork and tune the strongest composition." },
+    { "id": "p9", "shouldTrigger": true, "prompt": "创建一套可以导出静态图片的程序化艺术生成器。" },
+    { "id": "p10", "shouldTrigger": true, "prompt": "Turn this material and motion reference into an original generative-art sketch." },
+    { "id": "n1", "shouldTrigger": false, "prompt": "生成一张写实的产品宣传图。" },
+    { "id": "n2", "shouldTrigger": false, "prompt": "Design a conventional SaaS landing page." },
+    { "id": "n3", "shouldTrigger": false, "prompt": "把这张照片裁成正方形。" },
+    { "id": "n4", "shouldTrigger": false, "prompt": "画一个系统架构图。" },
+    { "id": "n5", "shouldTrigger": false, "prompt": "Create a PowerPoint presentation about generative AI." },
+    { "id": "n6", "shouldTrigger": false, "prompt": "分析这段随机数代码为什么不安全。" },
+    { "id": "n7", "shouldTrigger": false, "prompt": "Generate an app icon from this logo brief." },
+    { "id": "n8", "shouldTrigger": false, "prompt": "总结一篇关于数字艺术的文章。" },
+    { "id": "n9", "shouldTrigger": false, "prompt": "Implement the supplied Figma design exactly." },
+    { "id": "n10", "shouldTrigger": false, "prompt": "给现有网页换一套品牌配色。" }
+  ]
+}

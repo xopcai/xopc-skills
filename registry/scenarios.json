@@ -880,6 +880,16 @@
       "priority": 16
     },
     {
+      "id": "create-generative-art",
+      "title": "将视觉概念转成可复现的生成艺术系统",
+      "domain": "design-media",
+      "stage": "experimental",
+      "strategy": "build",
+      "briefPath": "briefs/create-generative-art.md",
+      "targetOutcome": "交付可调参、可复现、可导出且经过多种子检查的交互式生成艺术作品",
+      "priority": 12
+    },
+    {
       "id": "review-tender-response",
       "title": "逐条审查招标要求与投标响应合规性",
       "domain": "professional",

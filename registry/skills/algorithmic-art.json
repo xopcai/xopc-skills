@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 2,
+  "name": "algorithmic-art",
+  "path": "skills/generative-art/algorithmic-art",
+  "version": "0.18.4",
+  "stage": "experimental",
+  "scenarioId": "create-generative-art",
+  "origin": "xopc-original",
+  "license": "MIT",
+  "owner": "XOPC Skills Team",
+  "localizations": {
+    "en": {
+      "displayName": "Algorithmic Art",
+      "description": "Design reproducible, interactive generative-art systems with meaningful parameters, seed controls, export, and multi-seed visual verification."
+    },
+    "zh-CN": {
+      "displayName": "算法艺术",
+      "description": "设计具有有效参数、种子控制、导出能力和多种子视觉检查的可复现交互式生成艺术系统。"
+    }
+  },
+  "compatibility": {
+    "agents": ["Codex", "Claude Code", "Cursor", "Gemini CLI"],
+    "runtime": ["Workspace file writing and image-generation tools", "Modern web browser for interactive artifacts"],
+    "os": ["macOS", "Linux", "Windows"]
+  },
+  "qualityGates": {
+    "Q0": "xopc-product-scenario",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "passed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Run visual-quality baseline across multiple seeds and concepts",
+    "Measure determinism, export, and browser-performance defects",
+    "Complete independent creative and copyright-boundary review"
+  ]
+}

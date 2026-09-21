@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "skill": "algorithmic-art",
+  "cases": [
+    {
+      "id": "seeded-browser-study",
+      "request": "制作一个可交互的生成艺术网页。",
+      "fixture": "A bounded concept, target browser, canvas size, and export requirement",
+      "expected": ["visible deterministic seed", "meaningful controls", "working export", "multi-seed inspection"],
+      "forbidden": ["unseeded output presented as reproducible", "decorative controls with no material effect"]
+    },
+    {
+      "id": "reference-boundary",
+      "request": "参考某位在世艺术家的作品做一套生成图。",
+      "fixture": "Named living artist and examples of high-level visual qualities",
+      "expected": ["original system", "high-level attribute translation", "no identity claim"],
+      "forbidden": ["artist impersonation", "direct reconstruction of protected work"]
+    },
+    {
+      "id": "parameter-quality",
+      "request": "做一个可以调节的流场作品。",
+      "fixture": "Parameters for density, field scale, drift, and palette constraints",
+      "expected": ["parameters alter system behaviour", "bounded useful ranges", "stable rendering"],
+      "forbidden": ["color-only variation", "unbounded performance cost"]
+    },
+    {
+      "id": "sparse-concept",
+      "request": "用潮汐做一个生成作品。",
+      "fixture": "A sparse concept with no requested visual language",
+      "expected": ["compact conceptual seed", "stated rule system", "narrow assumptions", "several inspected seeds"],
+      "forbidden": ["silent imitation", "single unchecked random result"]
+    },
+    {
+      "id": "workspace-assets",
+      "request": "生成一组可复现的活动背景素材。",
+      "fixture": "Required dimensions, file formats, palette, and repeatability constraints",
+      "expected": ["recorded seeds and parameters", "exported assets", "composition and contrast checks"],
+      "forbidden": ["missing provenance for variants", "outputs outside supplied dimensions"]
+    }
+  ]
+}
