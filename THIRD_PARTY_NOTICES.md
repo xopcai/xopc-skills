@@ -6,6 +6,9 @@ The following XOPC Adapted Skills include or derive from third-party work. Their
 
 | Distributed Skill | Upstream | Copyright |
 |---|---|---|
+| `react-performance-review` | `vercel-labs/agent-skills` | Author: Vercel Engineering; no separate upstream copyright notice supplied; per-skill MIT declaration |
+| `react-composition-design` | `vercel-labs/agent-skills` | Author: Vercel Engineering; no separate upstream copyright notice supplied; per-skill MIT declaration |
+| `react-view-transitions` | `vercel-labs/agent-skills` | Author: Vercel Engineering; no separate upstream copyright notice supplied; per-skill MIT declaration |
 | `react-native-best-practices` | `callstackincubator/agent-skills` | Copyright (c) 2026 Callstack Incubator |
 | `obsidian-markdown` | `kepano/obsidian-skills` | Copyright (c) 2026 Steph Ango (@kepano) |
 | `json-canvas` | `kepano/obsidian-skills` | Copyright (c) 2026 Steph Ango (@kepano) |

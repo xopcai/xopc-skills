@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "name": "react-performance-review",
+  "path": "skills/react-web-performance/react-performance-review",
+  "version": "0.19.0",
+  "stage": "experimental",
+  "scenarioId": "diagnose-react-web-performance",
+  "origin": "xopc-adapted",
+  "license": "MIT",
+  "owner": "XOPC Skills Team",
+  "source": "skills/react-web-performance/react-performance-review/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "React Web Performance Review",
+      "description": "Diagnose an existing React or Next.js performance bottleneck using traces, bundle evidence, request dependencies, and render behavior; propose and verify a bounded change."
+    },
+    "zh-CN": {
+      "displayName": "React 网页性能诊断",
+      "description": "依据请求时序、包体和渲染证据定位 React 或 Next.js 性能瓶颈，提出并验证有限范围的优化。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "User-supplied React project; installed-version documentation and authorized build/browser tools"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Measure no-Skill versus with-Skill outcomes on real projects",
+    "Complete independent behavioral and cross-version evaluation",
+    "Verify browser/runtime behavior on the target application"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "react-composition-design",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Refactor this React composer with conflicting edit and forward flags.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "设计 React compound components 的共享状态边界。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Create explicit React component variants without duplicating the UI.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Review state ownership between a React composer and sibling preview.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Separate this React input UI from its global store implementation.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Keep React 18 refs working while refactoring our reusable component API.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Migrate these consumers to a composable React dialog API.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "这个 React 组件 render props 和 children 应该如何取舍？",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Refactor two independent form instances without shared draft state.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Design a compatibility adapter for our boolean-heavy React component.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Tune React bundle size without changing its API.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Design a generic Go module interface.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Make this existing button blue.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Implement native SwiftUI components.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Add a React view transition.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Diagnose a Next.js request waterfall.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Review this SQL schema.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Write product requirements.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Upgrade every dependency in the app.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Translate a component documentation page.",
+      "shouldTrigger": false
+    }
+  ]
+}

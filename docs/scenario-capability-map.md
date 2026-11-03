@@ -4,6 +4,9 @@ The official repository organizes Skills around user outcomes. A Skill has exact
 
 | Scenario area | Directory | User outcome | Current Skills | Exclusions |
 |---|---|---|---|---|
+| React web performance | `skills/react-web-performance` | Request, bundle and render evidence becomes a measured bounded optimization | `react-performance-review` | General defects, native performance, redesign |
+| React component composition | `skills/react-component-design` | Conflicting modes and shared state become a compatible component contract | `react-composition-design` | General architecture, styling, performance-only work |
+| React web motion | `skills/react-web-motion` | A scoped transition becomes version-checked accessible browser behavior | `react-view-transitions` | Native motion, video production, static design |
 | One-person company | `skills/one-person-company` | One founder's evidence and constraints become a focused path from community to sustainable operation | `find-community`, `validate-idea`, `processize`, `mvp`, `pricing`, `first-customers`, `marketing-plan`, `grow-sustainably`, `minimalist-review`, `company-values` | Generic research, artifact production, autonomous outreach, regulated advice |
 | Decision research | `skills/decision-research` | Current evidence becomes a decision brief | `evidence-based-research` | Prospect lists, single-source summaries |
 | Meeting execution | `skills/meeting-execution` | Existing notes become decisions and owned actions | `meeting-to-actions` | Scheduling, live transcription, general summaries |

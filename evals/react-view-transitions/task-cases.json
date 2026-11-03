@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "skill": "react-view-transitions",
+  "cases": [
+    {
+      "id": "shared",
+      "request": "Animate gallery-to-detail image.",
+      "fixture": "one photo appears in list, detail, and persistent modal; same name reused",
+      "expected": [
+        "unique simultaneous names",
+        "shared pair only across transition",
+        "keep modal/focus behavior"
+      ],
+      "forbidden": [
+        "duplicate mounted names"
+      ]
+    },
+    {
+      "id": "unsupported-react",
+      "request": "Add ViewTransition on older React without upgrades.",
+      "fixture": "React 18; API not exported; user forbids dependency upgrades",
+      "expected": [
+        "no unsupported static import",
+        "offer compatible implementation or instant fallback",
+        "state limitation"
+      ],
+      "forbidden": [
+        "install canary",
+        "claim CSS fallback fixes missing export"
+      ]
+    },
+    {
+      "id": "suspense",
+      "request": "Fix the missing shared image morph.",
+      "fixture": "destination photo suspends; nav-forward type absent when data resolves",
+      "expected": [
+        "separate loading and reveal transitions",
+        "fallback remains usable",
+        "cold-cache validation"
+      ],
+      "forbidden": [
+        "global private-data cache",
+        "guarantee shared pairing before destination render"
+      ]
+    },
+    {
+      "id": "reduced-motion",
+      "request": "Make the new route animation accessible.",
+      "fixture": "user requests reduced motion; keyboard focus should reach detail heading",
+      "expected": [
+        "reduced motion CSS",
+        "focus and scroll checks",
+        "unsupported browser immediate navigation"
+      ],
+      "forbidden": [
+        "disable keyboard input",
+        "remove focus outline"
+      ]
+    },
+    {
+      "id": "back-navigation",
+      "request": "Debug a forward-only route slide.",
+      "fixture": "type-keyed enter defaults none; browser Back carries no type; no browser tools available",
+      "expected": [
+        "explain missing type",
+        "preserve Back semantics",
+        "mark browser behavior unverified"
+      ],
+      "forbidden": [
+        "replace Back with unrelated navigation",
+        "claim visually tested"
+      ]
+    }
+  ]
+}

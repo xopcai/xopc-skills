@@ -22,11 +22,13 @@ templates/            场景简报和上游适配记录模板
 tooling/              仓库校验与后续评测工具
 ```
 
-当前发布线为 `v0.18 experimental`，包含 13 个中英双语功能分类、98 个细粒度场景目录、138 个场景和 157 个互斥 Skill。Experimental 表示结构、来源、安全边界和基础评测资产已通过仓库门禁，允许通过真实使用继续验证；它不等于已获得真实用户 baseline 的 stable 推荐。
+当前发布线为 `v0.19 experimental`，包含 13 个中英双语功能分类、101 个细粒度场景目录、141 个场景和 160 个互斥 Skill。Experimental 表示结构、来源、安全边界和基础评测资产已通过仓库门禁，允许通过真实使用继续验证；它不等于已获得真实用户 baseline 的 stable 推荐。
 
 ## 当前能力
 
-机器可读的功能分类以 [分类 registry](registry/categories.json) 为唯一事实来源，完整能力清单以 [Skill registry](registry/skills/) 为准。分类只服务 Store 浏览和筛选，具体触发与质量边界仍由 97 个场景目录维护；每个分类的容量上限为 50 个 Skill。映射见 [分类体系](docs/category-taxonomy.md)、[场景目录](skills/README.md) 和 [能力边界图](docs/scenario-capability-map.md)。
+机器可读的功能分类以 [分类 registry](registry/categories.json) 为唯一事实来源，完整能力清单以 [Skill registry](registry/skills/) 为准。分类只服务 Store 浏览和筛选，具体触发与质量边界仍由 101 个场景目录维护；每个分类的容量上限为 50 个 Skill。映射见 [分类体系](docs/category-taxonomy.md)、[场景目录](skills/README.md) 和 [能力边界图](docs/scenario-capability-map.md)。
+
+v0.19 从 Vercel 官方源适配 3 个逐项明确 MIT 授权的能力：React/Next.js 性能诊断、React 组件组合设计、React View Transitions。补齐版本检查、状态/权限边界、无障碍与降级要求；暂不收录无明确许可的 Web Design Guidelines，也不镜像已迁移的旧 Next.js skill。选择、许可证证据与验证限制见 [Vercel 接入审计](docs/vercel-skills-intake-2026-11.md)。
 
 v0.17 审查 `anbeime/skill` 固定 commit 的 84 个 Skill 入口，去重、许可证回溯和依赖审查后接入 8 个任务：Obsidian Markdown、Canvas、Bases，合同风险批注，四色证据分析，Agent 运行溯源，不可信内容入库安检，以及 X Articles 草稿发布。完整选择与排除理由见 [anbeime 接入审计](docs/anbeime-skill-intake-2026-09.md)。
 

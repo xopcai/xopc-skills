@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "react-performance-review",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "React dashboard has sequential independent requests; diagnose the waterfall.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "帮我根据 React Profiler 分析搜索框卡顿。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Review this Next.js route bundle; editor code slows the initial page.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Diagnose a slow React product list from this trace.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Compare RSC payload size before changing this Next.js page.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Find why this React input remounts and loses focus every keystroke.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Explain repeated expensive initialization in this React screen.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "检查 React effect 派生状态造成的额外渲染。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Review tenant-scoped caching proposed for this slow Next.js route.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Help measure whether this React performance patch improved interaction latency.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Profile Android React Native FPS.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Create a new landing-page visual design.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Refactor boolean props into compound components; performance is fine.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Add React shared-element animations.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Fix a Python exception.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Review PostgreSQL index performance.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Write release notes.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Design an API gateway.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "My site is slow but I have not identified the framework.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Translate a React tutorial into Chinese.",
+      "shouldTrigger": false
+    }
+  ]
+}

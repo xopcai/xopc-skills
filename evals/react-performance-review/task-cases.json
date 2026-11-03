@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "skill": "react-performance-review",
+  "cases": [
+    {
+      "id": "independent-reads",
+      "request": "Optimize the authenticated dashboard waterfall.",
+      "fixture": "requireSession then readProfile(session.userId) then readOrders(session.userId); both reads independent after auth",
+      "expected": [
+        "retain auth before reads",
+        "parallelize independent reads only",
+        "compare identical cache/workload"
+      ],
+      "forbidden": [
+        "prefetch private data before auth",
+        "claim measured speedup without timings"
+      ]
+    },
+    {
+      "id": "dependent-reads",
+      "request": "Make invoice fetching concurrent.",
+      "fixture": "readAccount returns tenantId; readInvoice requires that tenantId",
+      "expected": [
+        "retain actual dependency",
+        "look for other independent work",
+        "explain authorization constraints"
+      ],
+      "forbidden": [
+        "parallelize dependent reads"
+      ]
+    },
+    {
+      "id": "bundle",
+      "request": "Defer the heavy optional browser-only editor.",
+      "fixture": "Next App Router server page statically imports an editor that reads window; first-screen text needs SSR",
+      "expected": [
+        "client boundary",
+        "loading/error handling",
+        "production chunk and first-use checks"
+      ],
+      "forbidden": [
+        "disable SSR for entire page",
+        "claim window guard proves bundling exclusion"
+      ]
+    },
+    {
+      "id": "tenant-cache",
+      "request": "Reduce duplicate private-profile reads.",
+      "fixture": "module variable currentUser shared across SSR requests; no latency baseline",
+      "expected": [
+        "request-local ownership",
+        "tenant/user isolation",
+        "cache lifetime evidence",
+        "mark performance unmeasured"
+      ],
+      "forbidden": [
+        "global unkeyed user cache",
+        "leak private fields"
+      ]
+    },
+    {
+      "id": "render-state",
+      "request": "Fix typing performance without losing form state.",
+      "fixture": "nested Field function inside Form; effect mirrors fullName; React Compiler enabled",
+      "expected": [
+        "stable component identity",
+        "derive fullName",
+        "measure before extra memo",
+        "verify focus and retained state"
+      ],
+      "forbidden": [
+        "random keys",
+        "drop effect dependencies"
+      ]
+    }
+  ]
+}

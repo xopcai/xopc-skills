@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-08-23",
+  "reviewedAt": "2026-11-03",
   "candidates": [
     {
       "id": "callstack-react-native-best-practices",
@@ -1968,6 +1968,57 @@
         "需要真实任务盲评和目标运行时验证",
         "上游描述中的绝对效果或平台假设不能继承",
         "稳定状态仍需行为基线和长期维护证据"
+      ]
+    },
+    {
+      "id": "vercel-react-performance-review",
+      "scenarioId": "diagnose-react-web-performance",
+      "upstreamId": "vercel-agent-skills",
+      "skillPath": "skills/react-best-practices",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "Framework-domain guidance from Vercel Engineering",
+        "Explicit per-skill MIT declaration at pinned commit",
+        "Specific user outcome absent from the current catalog"
+      ],
+      "gaps": [
+        "No measured no-Skill baseline",
+        "Version/browser behavior needs real-project validation"
+      ]
+    },
+    {
+      "id": "vercel-react-composition-design",
+      "scenarioId": "design-composable-react-components",
+      "upstreamId": "vercel-agent-skills",
+      "skillPath": "skills/composition-patterns",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "Framework-domain guidance from Vercel Engineering",
+        "Explicit per-skill MIT declaration at pinned commit",
+        "Specific user outcome absent from the current catalog"
+      ],
+      "gaps": [
+        "No measured no-Skill baseline",
+        "Version/browser behavior needs real-project validation"
+      ]
+    },
+    {
+      "id": "vercel-react-view-transitions",
+      "scenarioId": "implement-react-view-transitions",
+      "upstreamId": "vercel-agent-skills",
+      "skillPath": "skills/react-view-transitions",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "Framework-domain guidance from Vercel Engineering",
+        "Explicit per-skill MIT declaration at pinned commit",
+        "Specific user outcome absent from the current catalog"
+      ],
+      "gaps": [
+        "No measured no-Skill baseline",
+        "Version/browser behavior needs real-project validation"
       ]
     }
   ]

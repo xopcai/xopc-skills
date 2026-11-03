@@ -1,0 +1,15 @@
+{
+  "mode": "adapted",
+  "repository": "https://github.com/vercel-labs/agent-skills",
+  "commit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
+  "path": "skills/react-best-practices",
+  "license": "MIT",
+  "copyright": "Upstream author Vercel Engineering; no separate upstream copyright notice supplied",
+  "licenseEvidence": "skills/react-best-practices/SKILL.md frontmatter declares license: MIT",
+  "xopcChanges": [
+    "Rewrote entrypoint for one bounded user outcome and installed-version checks",
+    "Distilled task-specific upstream guidance into self-contained references instead of copying compiled AGENTS.md",
+    "Added behavior preservation, evidence-based verification and explicit adjacent-skill boundaries",
+    "Added bilingual catalog metadata, 10+10 trigger fixtures and 5 task fixtures; no measured model baseline claimed"
+  ]
+}

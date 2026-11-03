@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.19.0 - 2026-11-03
+
+- Added three Experimental skills adapted from Vercel Engineering: React web performance review, React component composition, and React View Transitions.
+- Pinned per-skill MIT source, preserved attribution, and added scoped workflows, version checks, bilingual metadata, 60 trigger fixtures and 15 task fixtures.
+- Corrected overbroad upstream guidance around useContext, SSR, cache isolation and animation compatibility; recorded exclusions and remaining behavioral-validation limits.
+- Published the full 160-skill catalog, including the previously committed algorithmic-art addition from 0.18.4.
+
 ## 0.18.4 - 2026-09-21
 
 - Moved `algorithmic-art` from the xopc application bundle into the official Store as an Experimental Design & Media Skill.

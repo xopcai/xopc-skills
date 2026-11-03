@@ -4,6 +4,9 @@ Distributed Skills live at `skills/<scenario>/<skill-name>`. The scenario direct
 
 | Scenario directory | Primary outcome | Selected Skills |
 |---|---|---|
+| `react-web-performance` | Request, bundle and render evidence becomes a measured bounded optimization | `react-performance-review` |
+| `react-component-design` | Conflicting modes and shared state become a compatible component contract | `react-composition-design` |
+| `react-web-motion` | A scoped transition becomes version-checked accessible browser behavior | `react-view-transitions` |
 | `obsidian-authoring` | 把知识结构转化为可验证的 Obsidian Markdown、Canvas 或 Bases 文件 | `obsidian-markdown`, `json-canvas`, `obsidian-bases` |
 | `contract-risk-review` | 基于指定合同版本和审查立场生成有条款定位的风险、理由与修改建议 | `contract-risk-review` |
 | `four-color-evidence-analysis` | 把来源材料分成事实、解释、风险和行动，并保留跨卡片证据链 | `four-color-evidence-analysis` |

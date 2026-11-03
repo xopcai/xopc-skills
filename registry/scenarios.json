@@ -1378,6 +1378,36 @@
       "briefPath": "briefs/x-article-publishing.md",
       "targetOutcome": "把本地 Markdown 和图片转换为可核验的 X Articles 草稿，并在明确授权后发布",
       "priority": 14
+    },
+    {
+      "id": "diagnose-react-web-performance",
+      "title": "React 网页性能诊断",
+      "domain": "react-web-performance",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/diagnose-react-web-performance.md",
+      "targetOutcome": "把 React/Next.js 性能证据转化为可验证、保留行为的优化与对比报告",
+      "priority": 14
+    },
+    {
+      "id": "design-composable-react-components",
+      "title": "React 组件组合设计",
+      "domain": "react-component-design",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/design-composable-react-components.md",
+      "targetOutcome": "把膨胀的 React 组件 API 转化为可组合、行为兼容且可测试的组件契约",
+      "priority": 14
+    },
+    {
+      "id": "implement-react-view-transitions",
+      "title": "React 视图转场动效",
+      "domain": "react-web-motion",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/implement-react-view-transitions.md",
+      "targetOutcome": "把明确的 React 转场需求变为有版本证据、无障碍和降级验证的交互动效",
+      "priority": 14
     }
   ]
 }

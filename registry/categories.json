@@ -107,7 +107,9 @@
         "design-deep-software-module",
         "deliver-wechat-miniprogram",
         "market-website-search-foundations",
-        "market-marketing-free-tools"
+        "market-marketing-free-tools",
+        "diagnose-react-web-performance",
+        "design-composable-react-components"
       ],
       "skills": [
         "playwright-webapp-testing",
@@ -126,7 +128,9 @@
         "programmatic-seo",
         "schema",
         "site-architecture",
-        "free-tools"
+        "free-tools",
+        "react-performance-review",
+        "react-composition-design"
       ]
     },
     {
@@ -181,7 +185,8 @@
         "create-decision-diagram",
         "create-generative-art",
         "market-conversion-optimization",
-        "market-marketing-media-production"
+        "market-marketing-media-production",
+        "implement-react-view-transitions"
       ],
       "skills": [
         "frontend-design",
@@ -197,7 +202,8 @@
         "popups",
         "signup",
         "image",
-        "video"
+        "video",
+        "react-view-transitions"
       ]
     },
     {

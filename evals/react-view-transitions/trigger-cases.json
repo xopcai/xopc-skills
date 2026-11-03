@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "react-view-transitions",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Add a React ViewTransition shared image from gallery to detail.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "为 React 列表排序添加视图转场并保留稳定 key。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Debug duplicate ViewTransition names when a modal opens.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Implement enter and exit transitions on this React panel.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Check ViewTransition support in this installed React application.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Add reduced-motion support to our React view transitions.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Debug React shared elements when incoming content suspends.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Fix missing type-keyed animation on browser Back in this Next.js app.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Verify graceful fallback for React view transitions in an unsupported browser.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Implement the requested React route animation without changing navigation behavior.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Render a product launch video.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Animate a native Android screen transition.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Make this static React page more attractive.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Design React component composition without animation.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Diagnose a React data-fetch waterfall.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Create a CSS hover color on a plain HTML button.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Write a film storyboard.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Upgrade all Next.js dependencies.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Fix a Python animation export script.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Explain the history of browser animation APIs.",
+      "shouldTrigger": false
+    }
+  ]
+}

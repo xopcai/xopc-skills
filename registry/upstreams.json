@@ -85,11 +85,11 @@
     {
       "id": "vercel-agent-skills",
       "repository": "https://github.com/vercel-labs/agent-skills",
-      "observedCommit": "dd089a8c752c966dee8bf0f27cb625ba193ffd9e",
+      "observedCommit": "1a2c79d4e6c4a2283dc2c614b6538cbe1ed5ca62",
       "role": "quality-reference",
-      "licenseStatus": "per-skill-review",
-      "decision": "research",
-      "notes": "React/Next.js 规则组织和 Vercel 结果型工作流值得研究；仓库未声明统一 SPDX 许可证，禁止直接复制直到逐项确认。"
+      "licenseStatus": "per-skill-mit-reviewed",
+      "decision": "candidate",
+      "notes": "React performance, composition and view-transition directories explicitly declare MIT in SKILL.md at this commit; adapted individually. Web-design-guidelines lacks an explicit license and remains reference-only. No repository-wide redistribution claim."
     },
     {
       "id": "supabase-agent-skills",

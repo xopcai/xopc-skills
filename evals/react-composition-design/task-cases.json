@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "skill": "react-composition-design",
+  "cases": [
+    {
+      "id": "flags",
+      "request": "Refactor the composer API.",
+      "fixture": "isEdit/isForward can both be true; shared input and different action footers",
+      "expected": [
+        "valid variants explicit",
+        "share useful primitives",
+        "consumer migration"
+      ],
+      "forbidden": [
+        "new flag combinations"
+      ]
+    },
+    {
+      "id": "siblings",
+      "request": "Share draft between composer and preview.",
+      "fixture": "preview sibling outside visual Frame; both need same draft",
+      "expected": [
+        "nearest common owner",
+        "provider wraps both if needed",
+        "one source of truth"
+      ],
+      "forbidden": [
+        "effect mirror",
+        "module singleton"
+      ]
+    },
+    {
+      "id": "react18",
+      "request": "Preserve our public React 18 library API.",
+      "fixture": "consumer uses forwardRef; supported versions include React 18",
+      "expected": [
+        "Context.Provider and useContext compatible",
+        "forwardRef retained",
+        "consumer type checks"
+      ],
+      "forbidden": [
+        "require React 19 use or ref-as-prop"
+      ]
+    },
+    {
+      "id": "render-props",
+      "request": "Remove render props if appropriate.",
+      "fixture": "virtualized List uses renderItem({item,index}); static dialog has renderHeader()",
+      "expected": [
+        "keep data-providing renderItem",
+        "consider children for static header",
+        "bounded API change"
+      ],
+      "forbidden": [
+        "ban render props universally"
+      ]
+    },
+    {
+      "id": "isolation",
+      "request": "Make reusable form variants independent.",
+      "fixture": "two forms with different controlled values; current provider shares a global draft",
+      "expected": [
+        "separate instances",
+        "controlled values stay owned",
+        "reset/focus/submission checks"
+      ],
+      "forbidden": [
+        "shared mutable module draft"
+      ]
+    }
+  ]
+}

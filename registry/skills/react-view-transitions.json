@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "name": "react-view-transitions",
+  "path": "skills/react-web-motion/react-view-transitions",
+  "version": "0.19.0",
+  "stage": "experimental",
+  "scenarioId": "implement-react-view-transitions",
+  "origin": "xopc-adapted",
+  "license": "MIT",
+  "owner": "XOPC Skills Team",
+  "source": "skills/react-web-motion/react-view-transitions/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "React View Transitions",
+      "description": "Implement or debug React ViewTransition shared elements, list reorders, or enter/exit and route animations, with installed-version checks, reduced motion, and browser fallback."
+    },
+    "zh-CN": {
+      "displayName": "React 视图转场动效",
+      "description": "实现或排查 React 共享元素、列表重排及页面进退场动效，核对版本并验证减弱动态与浏览器降级。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "User-supplied React project; installed-version documentation and authorized build/browser tools"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Measure no-Skill versus with-Skill outcomes on real projects",
+    "Complete independent behavioral and cross-version evaluation",
+    "Verify browser/runtime behavior on the target application"
+  ]
+}
