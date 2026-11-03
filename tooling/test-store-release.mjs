@@ -43,7 +43,10 @@ try {
   if (hash(outputs[0]) !== hash(outputs[1])) throw new Error("Store release build is not deterministic")
   const releaseEntries = readStoredZipEntries(readFileSync(outputs[0]))
   const manifest = JSON.parse(releaseEntries.get("release-manifest.json")?.toString("utf8") ?? "null")
-  if (manifest?.schemaVersion !== 4 || manifest.defaultLocale !== "en") throw new Error("Release manifest localization contract is missing")
+  if (manifest?.schemaVersion !== 5 || manifest.defaultLocale !== "en") throw new Error("Release manifest localization contract is missing")
+  if (manifest.branding?.icon !== "branding/official-skill.png" || !releaseEntries.has(manifest.branding.icon)) {
+    throw new Error("Release manifest branding contract is missing")
+  }
   for (const skill of manifest.skills ?? []) {
     if (!skill.localizations?.en || !skill.localizations?.["zh-CN"]) throw new Error(`Missing manifest localizations for ${skill.name}`)
     const packageEntries = readStoredZipEntries(releaseEntries.get(skill.artifactPath) ?? Buffer.alloc(0))
@@ -54,7 +57,7 @@ try {
       throw new Error(`Missing SKILL.md localization metadata for ${skill.name}`)
     }
   }
-  console.log("Store release test passed: builds are deterministic, exclude untracked files, and embed SKILL.md localization metadata.")
+  console.log("Store release test passed: builds are deterministic and embed localization and branding metadata.")
 } finally {
   rmSync(temp, { recursive: true, force: true })
 }

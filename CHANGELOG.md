@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.19.1 - 2026-11-03
+
+- Included the existing release-branding implementation to match the production Store manifest v5 contract, with the shared official Skill icon.
+- Verified deterministic bundles include the branding asset; resolves the schemaVersion/branding validation rejection seen when uploading v0.19.0.
+
 ## 0.19.0 - 2026-11-03
 
 - Added three Experimental skills adapted from Vercel Engineering: React web performance review, React component composition, and React View Transitions.

@@ -197,6 +197,7 @@ for (const category of categoryRegistry.categories) {
 const commit = options.commit ?? gitCommit()
 if (!/^[a-f0-9]{40}$/.test(commit)) throw new Error("--commit must be a full lowercase Git SHA")
 const output = resolve(root, options.out ?? `dist/xopc-skills-${packageJson.version}.zip`)
+const officialSkillIcon = readFileSync(join(root, "assets/official-skill.png"))
 mkdirSync(dirname(output), { recursive: true })
 
 const catalogFiles = readdirSync(join(root, "registry/skills")).filter((name) => name.endsWith(".json")).sort()
@@ -248,15 +249,17 @@ visitSkills(join(root, "skills"))
 if (discovered.length !== skills.length) throw new Error(`Registry has ${skills.length} Skills but filesystem has ${discovered.length}`)
 
 const manifest = {
-  schemaVersion: 4,
+  schemaVersion: 5,
   catalogVersion: packageJson.version,
   defaultLocale: "en",
   supportedLocales: ["en", "zh-CN"],
+  branding: { icon: "branding/official-skill.png" },
   repository: "https://github.com/xopcai/xopc-skills",
   commit,
   categories: categories.filter((category) => skills.some((skill) => skill.category === category.id)),
   skills,
 }
+bundleEntries.push({ name: "branding/official-skill.png", data: officialSkillIcon })
 bundleEntries.push({ name: "release-manifest.json", data: `${JSON.stringify(manifest, null, 2)}\n` })
 const bundle = createZip(bundleEntries)
 writeFileSync(output, bundle)
