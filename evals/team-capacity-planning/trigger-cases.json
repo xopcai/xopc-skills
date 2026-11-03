@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "team-capacity-planning",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Compute next quarter team capacity by role.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "检查团队新增项目需求是否超出净可用工时。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Compare a hiring-delay scenario against our team workload.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Find specialist bottlenecks despite spare hours in other roles.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Plan team capacity including leave, meetings and reserve.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Recalculate the impact of deferring one project on capacity.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Validate whether our team is subtracting BAU hours twice.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Stress-test proposed commitments against a range of demand estimates.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Identify role-week deficits without netting them across months.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Prepare a capacity gap report without changing staff assignments.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Plan my personal work week.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Analyze budget versus actual expenses.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Score individual employee productivity.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Automatically reassign everyone in the tracker.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Pick which named employee should be fired.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Create a product outcome roadmap without resource analysis.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Make a chart from existing capacity results.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Calculate household expenses.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Prepare a calendar meeting agenda.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Summarize completed project milestones.",
+      "shouldTrigger": false
+    }
+  ]
+}

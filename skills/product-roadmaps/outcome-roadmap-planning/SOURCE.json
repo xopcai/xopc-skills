@@ -1,0 +1,15 @@
+{
+  "mode": "adapted",
+  "repository": "https://github.com/phuryn/pm-skills",
+  "commit": "2a12295a7717569baa7be181b4cfebe3ca38a6bb",
+  "path": "pm-execution/skills/outcome-roadmap",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Pawel Huryn",
+  "licenseEvidence": "repository LICENSE",
+  "xopcChanges": [
+    "Rewrote workflow and references for one non-overlapping user artifact",
+    "Removed slash-command variables, Connector placeholders and client-specific assumptions",
+    "Added uncertainty, privacy, task-authorization and adjacent-skill boundaries",
+    "Added bilingual metadata and trigger/task fixtures; no measured model baseline claimed"
+  ]
+}

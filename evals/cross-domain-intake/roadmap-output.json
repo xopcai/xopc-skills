@@ -1,0 +1,51 @@
+{
+  "mappings": [
+    {
+      "initiative_id": "F1",
+      "outcome_id": "O1"
+    },
+    {
+      "initiative_id": "F2",
+      "outcome_id": "O1"
+    },
+    {
+      "initiative_id": "F3",
+      "outcome_id": "O2",
+      "hard_deadline": "2026-12-15"
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "O1",
+      "hypothesis": "Returning buyers can resume product discovery with less setup effort.",
+      "metric": {
+        "name": "Time to successful result",
+        "population": "Returning buyers resuming a saved or recent search",
+        "start": "search resumed",
+        "stop": "relevant result opened",
+        "statistic": "median among successful eligible sessions",
+        "window": "proposed weekly cohort; instrumentation pending"
+      },
+      "baseline": null,
+      "target": null,
+      "guardrail": "Report successful-result and abandonment rates for all eligible sessions.",
+      "review": "Confirm events and baseline with analytics owner before proposing a target."
+    },
+    {
+      "id": "O2",
+      "hypothesis": "Billing users can retrieve an accurate invoice without requesting support.",
+      "metric": {
+        "name": "Successful invoice retrieval rate",
+        "population": "Authorized billing users requesting an eligible invoice",
+        "numerator": "Requests that return a correct invoice",
+        "denominator": "Eligible retrieval requests",
+        "window": "post-release evaluation window to be agreed"
+      },
+      "baseline": null,
+      "target": null,
+      "guardrail": "Check authorization, invoice correctness and support escalations.",
+      "review": "Verify customer acceptance criteria with owner."
+    }
+  ],
+  "status": "draft; targets and outcome effects unverified"
+}

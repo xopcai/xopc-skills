@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.20.0 - 2026-11-03
+
+- Added four Experimental, non-React workplace workflows: analysis quality review, structured hiring interview planning, team capacity planning and outcome roadmap planning.
+- Adapted pinned Apache-2.0 Anthropic Knowledge Work Plugins and MIT Pawel Huryn PM Skills sources with per-package attribution, modification notices, bilingual metadata and distinct routing boundaries.
+- Added 80 trigger fixtures, 20 task fixtures and nine executable local checks covering capacity CLI errors/role-period gaps, SQL join grain, weighted means, interview coverage/time and roadmap mapping/commitments.
+- Added a standard-library-only capacity calculator; preserved manifest v5 branding and deterministic release packaging. Catalog total: 164 skills.
+
 ## 0.19.1 - 2026-11-03
 
 - Included the existing release-branding implementation to match the production Store manifest v5 contract, with the shared official Skill icon.

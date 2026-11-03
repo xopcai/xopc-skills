@@ -1,0 +1,5 @@
+Derived from https://github.com/anthropics/knowledge-work-plugins at 2574e29377c7173d0cecffef29a6ecbd7f8ccb5d, data/skills/validate-data.
+Upstream attribution: Anthropic, PBC.
+XOPC modifications: Copyright (c) 2026 XOPC Skills Team.
+Entrypoint and references rewritten for bounded, provider-neutral use on 2026-11-03; local helpers and evaluation assets added.
+No upstream NOTICE file was found for this selected source.

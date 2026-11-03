@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "name": "analysis-quality-review",
+  "path": "skills/analysis-quality/analysis-quality-review",
+  "version": "0.20.0",
+  "stage": "experimental",
+  "scenarioId": "validate-analysis-before-sharing",
+  "origin": "xopc-adapted",
+  "license": "Apache-2.0",
+  "owner": "XOPC Skills Team",
+  "source": "skills/analysis-quality/analysis-quality-review/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "Analysis Quality Review",
+      "description": "Review an existing analysis before sharing by checking metric grain, joins, denominators, period alignment, numerical results, and whether conclusions follow from evidence."
+    },
+    "zh-CN": {
+      "displayName": "数据分析交付质检",
+      "description": "在分析交付前核对统计粒度、关联、分母、周期和计算结果，区分可分享结论、必要保留意见与待修正项。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "Supplied or authorized read-only domain evidence"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Independent real-project no-Skill comparison",
+    "Domain expert review of omissions and misleading outputs",
+    "Validation with representative authorized source systems"
+  ]
+}

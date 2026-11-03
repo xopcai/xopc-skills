@@ -4,6 +4,10 @@ The official repository organizes Skills around user outcomes. A Skill has exact
 
 | Scenario area | Directory | User outcome | Current Skills | Exclusions |
 |---|---|---|---|---|
+| Analysis Quality Review | `skills/analysis-quality` | 将已有分析、底层数据和口径转化为可复算的交付前质检报告 | `analysis-quality-review` | creating the original visualization/report, writing arbitrary SQL, experimentation design, or claiming financial/audit certification |
+| Structured Interview Planning | `skills/hiring-interviews` | 把岗位要求转化为时间可行、证据导向的面试与评分工具包 | `structured-interview-planning` | ranking actual candidates, making hiring decisions, recruiting-pipeline reporting, job-seeker coaching, or contacting candidates |
+| Team Capacity Planning | `skills/team-capacity` | 把团队供给、已承诺工作和新增需求转化为可复算的容量缺口与备选计划 | `team-capacity-planning` | personal weekly planning, budget-variance accounting, individual productivity scoring, or silently changing assignments or staffing |
+| Outcome Roadmap Planning | `skills/product-roadmaps` | 将功能清单转化为保留原始承诺、指标口径与不确定性的产品成果路线图 | `outcome-roadmap-planning` | writing a detailed PRD, splitting approved specs into tickets, releasing notes, generic strategy, or silently changing committed dates |
 | React web performance | `skills/react-web-performance` | Request, bundle and render evidence becomes a measured bounded optimization | `react-performance-review` | General defects, native performance, redesign |
 | React component composition | `skills/react-component-design` | Conflicting modes and shared state become a compatible component contract | `react-composition-design` | General architecture, styling, performance-only work |
 | React web motion | `skills/react-web-motion` | A scoped transition becomes version-checked accessible browser behavior | `react-view-transitions` | Native motion, video production, static design |

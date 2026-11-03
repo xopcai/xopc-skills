@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "structured-interview-planning",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Design an interview kit for a support team lead.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "为招聘数据分析师设计结构化面试题和评分锚点。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Plan a 45-minute competency-based interview.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Create neutral follow-up probes for our interview panel.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Map role requirements to interview questions.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Review the consistency of this blank hiring scorecard.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Build an interview plan with an insufficient-evidence rating.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Create a debrief template for interviewers to record observations independently.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Adapt our interview kit to the approved alternative work-sample format.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Help allocate competencies across hiring panel members.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Rank these named applicants and choose who to hire.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Prepare me as a job applicant for an interview.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Review recruiting funnel conversion.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Schedule a panel interview with candidates.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Draft an employment offer.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Infer applicant personality from a photo.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Design customer discovery interviews.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Analyze performance ratings for current employees.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Write product requirements.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Send rejection emails to all applicants.",
+      "shouldTrigger": false
+    }
+  ]
+}

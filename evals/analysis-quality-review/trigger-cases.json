@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "analysis-quality-review",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Review this revenue analysis before the executive presentation.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "检查这份分析的关联是否导致重复计数。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Validate denominators in this churn report.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Check the weighted average in these reported results.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Assess whether this chart supports the stated conclusion.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "核对本月未完周期与上月完整周期的比较。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Challenge this analysis for survivorship bias.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Spot-check this SQL result against its reporting grain.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Review the confidence and caveats in this analysis draft.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Classify which claims can be verified when the report lacks source data.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Create a new chart from these sales figures.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Write a SQL query from scratch.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Review PostgreSQL production index performance.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Design an A/B test.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Analyze raw interview transcripts into themes.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Audit our statutory financial statements.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Fix a Python syntax error.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Design a survey form.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Summarize a report without checking its accuracy.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Translate an analysis report.",
+      "shouldTrigger": false
+    }
+  ]
+}

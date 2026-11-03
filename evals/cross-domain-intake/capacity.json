@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "pools": [
+    {
+      "period": "2026-W45",
+      "role": "designer",
+      "gross_hours": 80,
+      "leave_hours": 8,
+      "overhead_hours": 12,
+      "reserve_hours": 8,
+      "committed_hours": 40,
+      "proposed_hours": 20
+    },
+    {
+      "period": "2026-W45",
+      "role": "engineer",
+      "gross_hours": 80,
+      "leave_hours": 0,
+      "overhead_hours": 20,
+      "reserve_hours": 0,
+      "committed_hours": 20,
+      "proposed_hours": 20
+    },
+    {
+      "period": "2026-W46",
+      "role": "designer",
+      "gross_hours": 80,
+      "leave_hours": 0,
+      "overhead_hours": 20,
+      "reserve_hours": 0,
+      "committed_hours": 20,
+      "proposed_hours": 20
+    }
+  ]
+}

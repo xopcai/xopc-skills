@@ -31,11 +31,11 @@
     {
       "id": "anthropic-knowledge-work-plugins",
       "repository": "https://github.com/anthropics/knowledge-work-plugins",
-      "observedCommit": "5267cf7bff3031921d4474b8e8f86ad02d2b8f6d",
+      "observedCommit": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
       "role": "adaptation-candidate",
       "licenseStatus": "apache-2.0",
       "decision": "candidate",
-      "notes": "Anthropic 官方知识工作场景库；优先吸收企业搜索、运营、客服、数据和人力资源中边界清晰且可验证的工作流。"
+      "notes": "Anthropic 官方知识工作场景库；优先吸收企业搜索、运营、客服、数据和人力资源中边界清晰且可验证的工作流。 2026-11-03: reviewed selected cross-domain workflows at this commit; previously distributed source pins remain unchanged."
     },
     {
       "id": "googleworkspace-cli",
@@ -148,11 +148,11 @@
     {
       "id": "phuryn-pm-skills",
       "repository": "https://github.com/phuryn/pm-skills",
-      "observedCommit": "18468a95b427e70e258b51389796367c6f684e7d",
+      "observedCommit": "2a12295a7717569baa7be181b4cfebe3ca38a6bb",
       "role": "adaptation-candidate",
       "licenseStatus": "mit",
       "decision": "candidate",
-      "notes": "由 VoltAgent 产品管理官方分区发现；release-notes 场景简洁实用，XOPC 适配增加发布状态、证据和安全披露门槛。"
+      "notes": "由 VoltAgent 产品管理官方分区发现；release-notes 场景简洁实用，XOPC 适配增加发布状态、证据和安全披露门槛。 2026-11-03: reviewed selected cross-domain workflows at this commit; previously distributed source pins remain unchanged."
     },
     {
       "id": "microsoft-vscode-team-kit",

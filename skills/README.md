@@ -4,6 +4,10 @@ Distributed Skills live at `skills/<scenario>/<skill-name>`. The scenario direct
 
 | Scenario directory | Primary outcome | Selected Skills |
 |---|---|---|
+| `analysis-quality` | 将已有分析、底层数据和口径转化为可复算的交付前质检报告 | `analysis-quality-review` |
+| `hiring-interviews` | 把岗位要求转化为时间可行、证据导向的面试与评分工具包 | `structured-interview-planning` |
+| `team-capacity` | 把团队供给、已承诺工作和新增需求转化为可复算的容量缺口与备选计划 | `team-capacity-planning` |
+| `product-roadmaps` | 将功能清单转化为保留原始承诺、指标口径与不确定性的产品成果路线图 | `outcome-roadmap-planning` |
 | `react-web-performance` | Request, bundle and render evidence becomes a measured bounded optimization | `react-performance-review` |
 | `react-component-design` | Conflicting modes and shared state become a compatible component contract | `react-composition-design` |
 | `react-web-motion` | A scoped transition becomes version-checked accessible browser behavior | `react-view-transitions` |

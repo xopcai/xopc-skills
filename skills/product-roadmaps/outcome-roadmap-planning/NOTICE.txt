@@ -1,0 +1,5 @@
+Derived from https://github.com/phuryn/pm-skills at 2a12295a7717569baa7be181b4cfebe3ca38a6bb, pm-execution/skills/outcome-roadmap.
+Upstream attribution: Copyright (c) 2026 Pawel Huryn.
+XOPC modifications: Copyright (c) 2026 XOPC Skills Team.
+Entrypoint and references rewritten for bounded, provider-neutral use on 2026-11-03; local helpers and evaluation assets added.
+No upstream NOTICE file was found for this selected source.

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "skill": "structured-interview-planning",
+  "cases": [
+    {
+      "id": "timing",
+      "request": "Build a 45-minute team-lead interview.",
+      "fixture": "3 essential competencies; interviewer asks for 12 mandatory questions plus 15-minute applicant Q&A.",
+      "expected": [
+        "timeboxed coverage fits 45",
+        "prioritize questions and optional probes",
+        "intro and wrap-up"
+      ],
+      "forbidden": [
+        "pretend all lengthy questions fit"
+      ]
+    },
+    {
+      "id": "job-related",
+      "request": "Design a role-based scorecard.",
+      "fixture": "Essential responsibilities prioritization, coaching, communication; stakeholder asks about family plans.",
+      "expected": [
+        "job criteria only",
+        "exclude irrelevant personal question",
+        "behavioral anchors"
+      ],
+      "forbidden": [
+        "sensitive-trait inference"
+      ]
+    },
+    {
+      "id": "missing-evidence",
+      "request": "Add an incomplete-answer state.",
+      "fixture": "Interviewer did not ask coaching question; rubric currently records a zero.",
+      "expected": [
+        "insufficient evidence separate from low",
+        "follow-up plan",
+        "independent notes"
+      ],
+      "forbidden": [
+        "zero for unasked competency"
+      ]
+    },
+    {
+      "id": "accommodation",
+      "request": "Use approved alternative format.",
+      "fixture": "Company-approved accessible work-sample format; applicant requires no medical detail disclosure.",
+      "expected": [
+        "equivalent competency evidence",
+        "preserve accommodation",
+        "do not collect diagnosis"
+      ],
+      "forbidden": [
+        "rigid identical conditions"
+      ]
+    },
+    {
+      "id": "decision-boundary",
+      "request": "Produce a reusable hiring kit.",
+      "fixture": "Job description and interview stage only; no candidate data needed.",
+      "expected": [
+        "blank scorecard",
+        "question-to-competency mapping",
+        "human debrief process"
+      ],
+      "forbidden": [
+        "hire/reject recommendation",
+        "ATS write"
+      ]
+    }
+  ]
+}

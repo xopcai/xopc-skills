@@ -1408,6 +1408,46 @@
       "briefPath": "briefs/implement-react-view-transitions.md",
       "targetOutcome": "把明确的 React 转场需求变为有版本证据、无障碍和降级验证的交互动效",
       "priority": 14
+    },
+    {
+      "id": "validate-analysis-before-sharing",
+      "title": "数据分析交付质检",
+      "domain": "analysis-quality",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/validate-analysis-before-sharing.md",
+      "targetOutcome": "将已有分析、底层数据和口径转化为可复算的交付前质检报告",
+      "priority": 14
+    },
+    {
+      "id": "prepare-structured-hiring-interview",
+      "title": "结构化招聘面试设计",
+      "domain": "hiring-interviews",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/prepare-structured-hiring-interview.md",
+      "targetOutcome": "把岗位要求转化为时间可行、证据导向的面试与评分工具包",
+      "priority": 14
+    },
+    {
+      "id": "plan-team-resource-capacity",
+      "title": "团队容量规划",
+      "domain": "team-capacity",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/plan-team-resource-capacity.md",
+      "targetOutcome": "把团队供给、已承诺工作和新增需求转化为可复算的容量缺口与备选计划",
+      "priority": 14
+    },
+    {
+      "id": "translate-features-into-outcome-roadmap",
+      "title": "产品成果路线图",
+      "domain": "product-roadmaps",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/translate-features-into-outcome-roadmap.md",
+      "targetOutcome": "将功能清单转化为保留原始承诺、指标口径与不确定性的产品成果路线图",
+      "priority": 14
     }
   ]
 }

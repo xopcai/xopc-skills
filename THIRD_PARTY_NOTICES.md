@@ -6,6 +6,7 @@ The following XOPC Adapted Skills include or derive from third-party work. Their
 
 | Distributed Skill | Upstream | Copyright |
 |---|---|---|
+| `outcome-roadmap-planning` | `phuryn/pm-skills` | Copyright (c) 2026 Pawel Huryn |
 | `react-performance-review` | `vercel-labs/agent-skills` | Author: Vercel Engineering; no separate upstream copyright notice supplied; per-skill MIT declaration |
 | `react-composition-design` | `vercel-labs/agent-skills` | Author: Vercel Engineering; no separate upstream copyright notice supplied; per-skill MIT declaration |
 | `react-view-transitions` | `vercel-labs/agent-skills` | Author: Vercel Engineering; no separate upstream copyright notice supplied; per-skill MIT declaration |
@@ -140,3 +141,9 @@ Each Apache-derived distributed Skill contains its upstream `LICENSE.txt`. XOPC 
 ## WorkBuddy / QwenWork scenario references
 
 The twelve Skills added in v0.15 are original XOPC implementations under this repository's MIT license. Marketplace names and public product descriptions are discovery evidence only; no competitor package text, code, templates or assets are redistributed. The [intake audit](docs/workbuddy-qwenwork-intake-2026-09.md) records sources, exclusions and runtime dependencies. No endorsement by the referenced vendors is implied.
+
+## v0.20 cross-domain Apache-2.0 adaptations
+
+- `analysis-quality-review` derives from `anthropics/knowledge-work-plugins`, `data/skills/validate-data` at `2574e29377c7173d0cecffef29a6ecbd7f8ccb5d`; attribution: Anthropic, PBC. Each package contains the applicable license text and XOPC modification notice.
+- `structured-interview-planning` derives from `anthropics/knowledge-work-plugins`, `human-resources/skills/interview-prep` at `2574e29377c7173d0cecffef29a6ecbd7f8ccb5d`; attribution: Anthropic, PBC. Each package contains the applicable license text and XOPC modification notice.
+- `team-capacity-planning` derives from `anthropics/knowledge-work-plugins`, `operations/skills/capacity-plan` at `2574e29377c7173d0cecffef29a6ecbd7f8ccb5d`; attribution: Anthropic, PBC. Each package contains the applicable license text and XOPC modification notice.

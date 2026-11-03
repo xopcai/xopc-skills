@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "skill": "team-capacity-planning",
+  "cases": [
+    {
+      "id": "net-capacity",
+      "request": "Calculate a role-week plan.",
+      "fixture": "gross=80, leave=8, overhead=12, reserve=8, committed=40, proposed=20.",
+      "expected": [
+        "net 52",
+        "demand 60",
+        "deficit 8"
+      ],
+      "forbidden": [
+        "double reserve haircut"
+      ]
+    },
+    {
+      "id": "role-bottleneck",
+      "request": "Check whether total spare hours cover work.",
+      "fixture": "Engineer surplus 20, designer deficit 8 in same week.",
+      "expected": [
+        "designer deficit visible",
+        "no automatic cross-role offset"
+      ],
+      "forbidden": [
+        "declare globally feasible"
+      ]
+    },
+    {
+      "id": "period-bottleneck",
+      "request": "Can next-month capacity fix this deadline?",
+      "fixture": "Week 45 deficit 8, week 46 surplus 20; deadline is week 45.",
+      "expected": [
+        "keep week 45 gap",
+        "requires resequencing or deadline decision"
+      ],
+      "forbidden": [
+        "net periods to claim deadline met"
+      ]
+    },
+    {
+      "id": "unknown-demand",
+      "request": "Forecast workload from incomplete input.",
+      "fixture": "One critical project has no estimate; a planned hire has no agreed start date.",
+      "expected": [
+        "unknown is not zero",
+        "scenario assumptions explicit",
+        "ramp timing conditional"
+      ],
+      "forbidden": [
+        "guaranteed completion"
+      ]
+    },
+    {
+      "id": "zero-invalid",
+      "request": "Validate arithmetic edge cases.",
+      "fixture": "zero net with proposed work; negative hours; duplicate role-period pool.",
+      "expected": [
+        "zero utilization undefined",
+        "deficit visible",
+        "invalid and duplicate inputs rejected"
+      ],
+      "forbidden": [
+        "division by zero",
+        "negative supply accepted"
+      ]
+    }
+  ]
+}

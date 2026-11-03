@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "name": "team-capacity-planning",
+  "path": "skills/team-capacity/team-capacity-planning",
+  "version": "0.20.0",
+  "stage": "experimental",
+  "scenarioId": "plan-team-resource-capacity",
+  "origin": "xopc-adapted",
+  "license": "Apache-2.0",
+  "owner": "XOPC Skills Team",
+  "source": "skills/team-capacity/team-capacity-planning/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "Team Capacity Planning",
+      "description": "Compare team demand with net available hours by role and period, exposing bottlenecks, overcommitment, assumptions, and feasible scope or timing alternatives."
+    },
+    "zh-CN": {
+      "displayName": "团队容量规划",
+      "description": "按角色和周期核对净可用工时与需求，找出瓶颈和超额承诺，并比较调整范围、时间或资源的方案。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "Supplied or authorized read-only domain evidence",
+      "Python 3 standard library for optional capacity arithmetic"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Independent real-project no-Skill comparison",
+    "Domain expert review of omissions and misleading outputs",
+    "Validation with representative authorized source systems"
+  ]
+}

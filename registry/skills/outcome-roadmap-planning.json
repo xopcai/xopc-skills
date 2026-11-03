@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "name": "outcome-roadmap-planning",
+  "path": "skills/product-roadmaps/outcome-roadmap-planning",
+  "version": "0.20.0",
+  "stage": "experimental",
+  "scenarioId": "translate-features-into-outcome-roadmap",
+  "origin": "xopc-adapted",
+  "license": "MIT",
+  "owner": "XOPC Skills Team",
+  "source": "skills/product-roadmaps/outcome-roadmap-planning/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "Outcome Roadmap Planning",
+      "description": "Transform a feature or project roadmap into traceable customer and business outcome hypotheses with success metrics, evidence gaps, dependencies, and review windows."
+    },
+    "zh-CN": {
+      "displayName": "产品成果路线图",
+      "description": "把功能或项目清单转化为可追溯的客户与业务成果假设，明确指标、证据缺口、依赖和复查窗口。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "Supplied or authorized read-only domain evidence"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Independent real-project no-Skill comparison",
+    "Domain expert review of omissions and misleading outputs",
+    "Validation with representative authorized source systems"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "mode": "adapted",
+  "repository": "https://github.com/anthropics/knowledge-work-plugins",
+  "commit": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+  "path": "data/skills/validate-data",
+  "license": "Apache-2.0",
+  "copyright": "Anthropic, PBC",
+  "licenseEvidence": "data/LICENSE and repository LICENSE",
+  "xopcChanges": [
+    "Rewrote workflow and references for one non-overlapping user artifact",
+    "Removed slash-command variables, Connector placeholders and client-specific assumptions",
+    "Added uncertainty, privacy, task-authorization and adjacent-skill boundaries",
+    "Added bilingual metadata and trigger/task fixtures; no measured model baseline claimed"
+  ]
+}

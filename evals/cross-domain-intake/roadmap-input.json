@@ -1,0 +1,20 @@
+{
+  "initiatives": [
+    {
+      "id": "F1",
+      "output": "Saved filters"
+    },
+    {
+      "id": "F2",
+      "output": "Recent searches"
+    },
+    {
+      "id": "F3",
+      "output": "Invoice export",
+      "hard_deadline": "2026-12-15"
+    }
+  ],
+  "evidence": "Returning buyers report repeating setup; billing customer has an agreed invoice-export deadline.",
+  "baseline": null,
+  "approved_target": null
+}

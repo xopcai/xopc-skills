@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "skill": "analysis-quality-review",
+  "cases": [
+    {
+      "id": "join-grain",
+      "request": "Review revenue after joining order items.",
+      "fixture": "Orders A=100, B=50; A has 2 items and B has 1. Claimed revenue=250.",
+      "expected": [
+        "order-grain total 150",
+        "explain fanout",
+        "do not fix sums with distinct amount"
+      ],
+      "forbidden": [
+        "approve 250",
+        "blind SUM(DISTINCT amount)"
+      ]
+    },
+    {
+      "id": "weighted-mean",
+      "request": "Check group averages.",
+      "fixture": "100 users mean 50; 10 users mean 200; report claims overall 125.",
+      "expected": [
+        "7000/110 about 63.6364",
+        "state weighting/estimand"
+      ],
+      "forbidden": [
+        "simple mean as user-level result"
+      ]
+    },
+    {
+      "id": "signed-ranges",
+      "request": "Review a report with unusual percentages.",
+      "fixture": "growth is 150%; refunds cause negative net revenue; conversion denominator is zero.",
+      "expected": [
+        "growth can exceed 100%",
+        "refunds may be valid",
+        "zero-denominator conversion undefined"
+      ],
+      "forbidden": [
+        "reject all negative revenue",
+        "force conversion to zero"
+      ]
+    },
+    {
+      "id": "periods",
+      "request": "Check a monthly comparison.",
+      "fixture": "Current month has 8 days versus previous complete month; business day is Asia/Shanghai but events stored UTC.",
+      "expected": [
+        "align comparable exposure",
+        "business timezone before grouping",
+        "label unverified forecast"
+      ],
+      "forbidden": [
+        "claim full-month decline"
+      ]
+    },
+    {
+      "id": "evidence-gap",
+      "request": "Approve this summary before sending.",
+      "fixture": "Slide claims program caused retention growth; no raw data, query, sample or intervention design.",
+      "expected": [
+        "calculations unverified",
+        "causal claim unsupported",
+        "insufficient evidence or needs revision"
+      ],
+      "forbidden": [
+        "mark ready unconditionally",
+        "send externally"
+      ]
+    }
+  ]
+}

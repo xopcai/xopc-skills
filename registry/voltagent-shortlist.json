@@ -80,6 +80,17 @@
       "originalRepository": "https://github.com/openai/skills"
     },
     {
+      "label": "phuryn/outcome-roadmap",
+      "scenarioId": "translate-features-into-outcome-roadmap",
+      "priority": 1,
+      "use": "adapt-evaluate",
+      "reason": "在固定 VoltAgent 产品管理分区发现；补齐功能清单到成果假设和指标的路线图转换，不复制示例收益数字。",
+      "indexUrl": "https://github.com/phuryn/pm-skills/tree/main/pm-execution/skills/outcome-roadmap",
+      "description": "Transform output roadmaps into outcome-focused strategic plans",
+      "section": "Product Management Skills by Pawel Huryn",
+      "originalRepository": "https://github.com/phuryn/pm-skills"
+    },
+    {
       "label": "remotion-dev/remotion",
       "scenarioId": "create-multiformat-media-content",
       "priority": 1,

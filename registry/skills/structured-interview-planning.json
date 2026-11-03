@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "name": "structured-interview-planning",
+  "path": "skills/hiring-interviews/structured-interview-planning",
+  "version": "0.20.0",
+  "stage": "experimental",
+  "scenarioId": "prepare-structured-hiring-interview",
+  "origin": "xopc-adapted",
+  "license": "Apache-2.0",
+  "owner": "XOPC Skills Team",
+  "source": "skills/hiring-interviews/structured-interview-planning/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "Structured Interview Planning",
+      "description": "Prepare a job-related hiring interview kit with competency coverage, consistent questions, evidence probes, anchored rubrics, panel ownership, and a debrief template."
+    },
+    "zh-CN": {
+      "displayName": "结构化招聘面试设计",
+      "description": "依据岗位要求设计能力覆盖、问题、追问、评分锚点、面试分工和复盘模板，供面试官一致使用。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "Supplied or authorized read-only domain evidence"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Independent real-project no-Skill comparison",
+    "Domain expert review of omissions and misleading outputs",
+    "Validation with representative authorized source systems"
+  ]
+}

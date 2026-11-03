@@ -2020,6 +2020,74 @@
         "No measured no-Skill baseline",
         "Version/browser behavior needs real-project validation"
       ]
+    },
+    {
+      "id": "anthropic-knowledge-work-plugins-analysis-quality-review",
+      "scenarioId": "validate-analysis-before-sharing",
+      "upstreamId": "anthropic-knowledge-work-plugins",
+      "skillPath": "data/skills/validate-data",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "Distinct non-React workplace artifact",
+        "Maintained primary source and redistribution license",
+        "Concrete method and inspectable examples"
+      ],
+      "gaps": [
+        "Provisional user demand; no measured baseline",
+        "Needs independent domain acceptance and omission evaluation"
+      ]
+    },
+    {
+      "id": "anthropic-knowledge-work-plugins-structured-interview-planning",
+      "scenarioId": "prepare-structured-hiring-interview",
+      "upstreamId": "anthropic-knowledge-work-plugins",
+      "skillPath": "human-resources/skills/interview-prep",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "Distinct non-React workplace artifact",
+        "Maintained primary source and redistribution license",
+        "Concrete method and inspectable examples"
+      ],
+      "gaps": [
+        "Provisional user demand; no measured baseline",
+        "Needs independent domain acceptance and omission evaluation"
+      ]
+    },
+    {
+      "id": "anthropic-knowledge-work-plugins-team-capacity-planning",
+      "scenarioId": "plan-team-resource-capacity",
+      "upstreamId": "anthropic-knowledge-work-plugins",
+      "skillPath": "operations/skills/capacity-plan",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "Distinct non-React workplace artifact",
+        "Maintained primary source and redistribution license",
+        "Concrete method and inspectable examples"
+      ],
+      "gaps": [
+        "Provisional user demand; no measured baseline",
+        "Needs independent domain acceptance and omission evaluation"
+      ]
+    },
+    {
+      "id": "phuryn-pm-skills-outcome-roadmap-planning",
+      "scenarioId": "translate-features-into-outcome-roadmap",
+      "upstreamId": "phuryn-pm-skills",
+      "skillPath": "pm-execution/skills/outcome-roadmap",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "Distinct non-React workplace artifact",
+        "Maintained primary source and redistribution license",
+        "Concrete method and inspectable examples"
+      ],
+      "gaps": [
+        "Provisional user demand; no measured baseline",
+        "Needs independent domain acceptance and omission evaluation"
+      ]
     }
   ]
 }

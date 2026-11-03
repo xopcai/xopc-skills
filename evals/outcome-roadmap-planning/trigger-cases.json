@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "outcome-roadmap-planning",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Transform our feature roadmap into customer outcome hypotheses.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "把功能清单改写成保留来源的产品成果路线图。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Map three initiatives to one measurable outcome without losing their identities.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Define baseline and guardrails for this outcome roadmap.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Review invented targets in our outcome-roadmap draft.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Convert our output roadmap while keeping the customer-agreed deadline.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Add learning objectives where roadmap outcome evidence is weak.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Create an original-output-to-outcome mapping for the quarterly roadmap.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Define metric populations and review windows for these roadmap outcomes.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Revise this outcome roadmap after conflicting strategy evidence.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Write a detailed PRD for this feature.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Split an approved specification into tasks.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Publish release notes.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Summarize current project status without changing the roadmap.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Automatically change tracker priorities.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Calculate team net available hours.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Create a company marketing strategy.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Write a personal weekly plan.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Design a landing page.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Implement the next roadmap feature in code.",
+      "shouldTrigger": false
+    }
+  ]
+}

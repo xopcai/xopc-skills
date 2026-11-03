@@ -1,0 +1,98 @@
+{
+  "role": "Support team lead",
+  "duration_minutes": 45,
+  "essential_competencies": [
+    "prioritization",
+    "coaching",
+    "communication"
+  ],
+  "segments": [
+    {
+      "purpose": "introduction",
+      "minutes": 5
+    },
+    {
+      "purpose": "competency",
+      "competency": "prioritization",
+      "minutes": 10
+    },
+    {
+      "purpose": "competency",
+      "competency": "coaching",
+      "minutes": 10
+    },
+    {
+      "purpose": "competency",
+      "competency": "communication",
+      "minutes": 10
+    },
+    {
+      "purpose": "applicant questions",
+      "minutes": 8
+    },
+    {
+      "purpose": "wrap-up",
+      "minutes": 2
+    }
+  ],
+  "questions": [
+    {
+      "competency": "prioritization",
+      "question": "Describe a time multiple customer issues needed attention. How did you decide what to handle first?",
+      "probes": [
+        "What evidence did you have?",
+        "What did you do personally?",
+        "What happened?"
+      ]
+    },
+    {
+      "competency": "coaching",
+      "question": "Describe feedback you gave that changed how a teammate handled customer work.",
+      "probes": [
+        "What behavior did you observe?",
+        "What did you ask them to try?",
+        "How did you follow up?"
+      ]
+    },
+    {
+      "competency": "communication",
+      "question": "Describe a difficult handoff between support and another team.",
+      "probes": [
+        "What information did each side need?",
+        "How did you check understanding?",
+        "What would you change?"
+      ]
+    }
+  ],
+  "rating_states": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "insufficient evidence"
+  ],
+  "evidence_scorecard": [],
+  "decision_owner": "Human hiring team; no candidate assessment in this kit",
+  "rubrics": {
+    "prioritization": {
+      "1": "Chooses an issue without considering impact or urgency after a neutral probe.",
+      "2": "Names one relevant criterion but does not explain a tradeoff.",
+      "3": "Compares impact, urgency and resources and explains a decision and observed result.",
+      "4": "Also tests assumptions, communicates tradeoffs and reflects on limitations."
+    },
+    "coaching": {
+      "1": "Describes only blame or directives without a work-related observation after probing.",
+      "2": "Identifies a behavior but provides no actionable feedback or follow-up.",
+      "3": "Describes specific observed behavior, actionable feedback and follow-up evidence.",
+      "4": "Also adapts coaching to feedback and checks whether the change persisted."
+    },
+    "communication": {
+      "1": "Provides no relevant handoff information or check of understanding after probing.",
+      "2": "Describes information transfer but leaves ownership or next action unclear.",
+      "3": "Shares material context, confirms ownership and checks understanding.",
+      "4": "Also anticipates conflicting needs and verifies whether the handoff resolved the problem."
+    }
+  },
+  "insufficient_evidence_action": "Record what was not elicited and plan a job-related follow-up; do not assign 1.",
+  "debrief": "Each interviewer records observations independently, then the human panel compares evidence, notes disagreement and chooses follow-up under the approved hiring process."
+}

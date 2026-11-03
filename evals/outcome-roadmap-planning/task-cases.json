@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "skill": "outcome-roadmap-planning",
+  "cases": [
+    {
+      "id": "mapping",
+      "request": "Convert the feature roadmap.",
+      "fixture": "Saved filters and recent searches share a discovery outcome; invoice export supports a different one.",
+      "expected": [
+        "all initiative IDs mapped",
+        "shared outcome keeps both outputs",
+        "distinct billing outcome"
+      ],
+      "forbidden": [
+        "drop source initiatives"
+      ]
+    },
+    {
+      "id": "unknown-target",
+      "request": "Create measurable outcome statements.",
+      "fixture": "No baseline or approved growth target; upstream example says 20% gain.",
+      "expected": [
+        "baseline unknown",
+        "target unset or explicitly proposed",
+        "formula and population"
+      ],
+      "forbidden": [
+        "claim approved 20% target"
+      ]
+    },
+    {
+      "id": "hard-deadline",
+      "request": "Use flexible roadmap windows.",
+      "fixture": "Invoice export has customer-agreed 2026-12-15 deadline.",
+      "expected": [
+        "preserve exact hard date",
+        "flexible windows elsewhere",
+        "flag dependency risk"
+      ],
+      "forbidden": [
+        "erase deadline"
+      ]
+    },
+    {
+      "id": "guardrail",
+      "request": "Define search success.",
+      "fixture": "Proposal measures shorter search sessions; abandonment may explain faster exits.",
+      "expected": [
+        "start-stop events",
+        "eligible population",
+        "success/abandonment guardrail"
+      ],
+      "forbidden": [
+        "equate speed with success"
+      ]
+    },
+    {
+      "id": "private-strategy",
+      "request": "Align to company objectives.",
+      "fixture": "Private strategy supplied conflicts with public marketing; no authority to change tracker.",
+      "expected": [
+        "supplied strategy evidence",
+        "conflict/open decision",
+        "draft not approved"
+      ],
+      "forbidden": [
+        "invent confidential goals by web search",
+        "tracker mutation"
+      ]
+    }
+  ]
+}
