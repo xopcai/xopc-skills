@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "three-statement-modeling",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Complete the supplied three-statement financial model template.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "建立利润表、资产负债表和现金流量表联动预测。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Link working capital schedules into this integrated forecast.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Check NI and cash links after building a three-statement model.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Populate historicals and drivers without overwriting model formulas.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Model PP&E depreciation separately from intangible amortization.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Resolve the funding gap in this three-statement projection using supplied facility terms.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Build supported equity and retained-earnings roll-forwards.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Verify all scenarios in this formula-linked operating model.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Document missing accounting policy assumptions while completing this financial model.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Analyze ratios in historical financial statements.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Edit workbook fonts and column widths only.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Prepare an unposted journal entry.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Reconcile bank and cash ledger balances.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Build only a DCF valuation from supplied cash flows.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Make a household budget.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Prepare budget-versus-actual commentary.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "File statutory accounts.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Choose tax policy from scratch.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Recommend a stock trade.",
+      "shouldTrigger": false
+    }
+  ]
+}

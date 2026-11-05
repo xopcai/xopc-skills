@@ -358,7 +358,9 @@
         "reconcile-account-balances",
         "draft-supported-journal-entry",
         "brief-legal-matter",
-        "draft-reviewed-legal-response"
+        "draft-reviewed-legal-response",
+        "build-linked-three-statement-model",
+        "model-dcf-valuation-and-sensitivity"
       ],
       "skills": [
         "document-requirements-review",
@@ -382,7 +384,9 @@
         "account-reconciliation",
         "journal-entry-drafting",
         "legal-matter-briefing",
-        "legal-response-drafting"
+        "legal-response-drafting",
+        "three-statement-modeling",
+        "dcf-valuation-sensitivity"
       ]
     },
     {

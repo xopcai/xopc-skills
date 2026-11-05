@@ -22,11 +22,13 @@ templates/            场景简报和上游适配记录模板
 tooling/              仓库校验与后续评测工具
 ```
 
-当前发布线为 `v0.21 experimental`，包含 13 个中英双语功能分类、111 个细粒度场景目录、151 个场景和 170 个互斥 Skill。Experimental 表示结构、来源、安全边界和基础评测资产已通过仓库门禁，允许通过真实使用继续验证；它不等于已获得真实用户 baseline 的 stable 推荐。
+当前发布线为 `v0.22 experimental`，包含 13 个中英双语功能分类、113 个细粒度场景目录、153 个场景和 172 个互斥 Skill。Experimental 表示结构、来源、安全边界和基础评测资产已通过仓库门禁，允许通过真实使用继续验证；它不等于已获得真实用户 baseline 的 stable 推荐。
 
 ## 当前能力
 
-机器可读的功能分类以 [分类 registry](registry/categories.json) 为唯一事实来源，完整能力清单以 [Skill registry](registry/skills/) 为准。分类只服务 Store 浏览和筛选，具体触发与质量边界仍由 111 个场景目录维护；每个分类的容量上限为 50 个 Skill。映射见 [分类体系](docs/category-taxonomy.md)、[场景目录](skills/README.md) 和 [能力边界图](docs/scenario-capability-map.md)。
+机器可读的功能分类以 [分类 registry](registry/categories.json) 为唯一事实来源，完整能力清单以 [Skill registry](registry/skills/) 为准。分类只服务 Store 浏览和筛选，具体触发与质量边界仍由 113 个场景目录维护；每个分类的容量上限为 50 个 Skill。映射见 [分类体系](docs/category-taxonomy.md)、[场景目录](skills/README.md) 和 [能力边界图](docs/scenario-capability-map.md)。
+
+v0.22 从 Anthropic Financial Services 固定 Apache-2.0 源补充三表联动模型与 DCF 估值/敏感性分析，修正上游资本结构与部分权益/税务假设。新增 40 条触发用例、10 个任务 fixture 和 17 项数值检查；公式工作簿重算与本地数值结果分别记录，详见 [金融模型接入审计](docs/financial-models-intake-2026-11.md)。
 
 v0.21 按普通办公、财务和法务任务补充 FAQ/帮助文章、流程变更申请、银行与总账对账、记账凭证草稿、法律事项简报和法务回复草稿 6 个能力。新增本地精确金额检查器、120 条触发用例、30 个任务 fixture 和 13 项可执行检查；范围、来源和验证限制见 [办公财务法务接入审计](docs/office-finance-legal-intake-2026-11.md)。
 

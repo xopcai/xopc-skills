@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "name": "three-statement-modeling",
+  "path": "skills/integrated-financial-models/three-statement-modeling",
+  "version": "0.22.0",
+  "stage": "experimental",
+  "scenarioId": "build-linked-three-statement-model",
+  "origin": "xopc-adapted",
+  "license": "Apache-2.0",
+  "owner": "XOPC Skills Team",
+  "source": "skills/integrated-financial-models/three-statement-modeling/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "Three-Statement Modeling",
+      "description": "Complete or build a formula-linked income statement, balance sheet and cash flow model from sourced historicals and explicit forecasts, preserving templates and checking cross-statement roll-forwards."
+    },
+    "zh-CN": {
+      "displayName": "三表联动模型",
+      "description": "依据有来源的历史数据和明确预测假设建立或补全利润表、资产负债表及现金流量表，保留公式并核对跨表勾稽。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "Supplied financial evidence and authorized workbook tools",
+      "Compatible spreadsheet recalculation engine for workbook acceptance",
+      "Python 3 standard library for local numerical helpers"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Independent financial-model expert acceptance",
+    "No-Skill baseline and real-workbook error/omission measurement",
+    "Cross-engine formula/recalculation tests on representative templates"
+  ]
+}

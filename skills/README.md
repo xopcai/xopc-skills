@@ -4,6 +4,8 @@ Distributed Skills live at `skills/<scenario>/<skill-name>`. The scenario direct
 
 | Scenario directory | Primary outcome | Selected Skills |
 |---|---|---|
+| `integrated-financial-models` | 依据有来源的历史数据和明确预测假设建立或补全利润表、资产负债表及现金流量表，保留公式并核对跨表勾稽。 | `three-statement-modeling` |
+| `business-valuation` | 基于明确假设建立 FCFF 折现估值、终值和企业到股权价值桥接，对敏感性格点完整重算并说明数据与方法限制。 | `dcf-valuation-sensitivity` |
 | `support-knowledge` | 把已核实的问题和解决方法整理为 FAQ、操作指南、故障排查或已知问题文章，保留适用范围和发布审核。 | `support-knowledge-article` |
 | `change-management` | 准备包含影响、依赖、实施步骤、沟通、失败触发条件和恢复验证的流程或系统变更审批材料。 | `change-request-planning` |
 | `finance-reconciliation` | 核对银行、总账或明细账余额，区分有证据的调节项与未解释差异，形成可复算的对账底稿。 | `account-reconciliation` |

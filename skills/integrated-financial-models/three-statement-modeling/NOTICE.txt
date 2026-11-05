@@ -1,0 +1,3 @@
+Derived from Anthropic financial-services, plugins/vertical-plugins/financial-analysis/skills/3-statement-model at 60565064557ca77b12f62aa7877f365d111c129d; upstream author: Anthropic.
+No applicable upstream NOTICE or separate copyright year found for this selected source.
+XOPC modifications: Copyright (c) 2026 XOPC Skills Team. Workflow, references and templates rewritten 2026-11-05; local standard-library check/calculation helpers are XOPC-authored.

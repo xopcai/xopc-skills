@@ -1,0 +1,80 @@
+{
+  "checks": [
+    {
+      "wacc": "0.08",
+      "growth": "-0.01",
+      "matched": true,
+      "status": "calculated"
+    },
+    {
+      "wacc": "0.08",
+      "growth": "0.00",
+      "matched": true,
+      "status": "calculated"
+    },
+    {
+      "wacc": "0.08",
+      "growth": "0.02",
+      "matched": true,
+      "status": "calculated"
+    },
+    {
+      "wacc": "0.08",
+      "growth": "0.10",
+      "matched": true,
+      "status": "invalid_rate_pair"
+    },
+    {
+      "wacc": "0.10",
+      "growth": "-0.01",
+      "matched": true,
+      "status": "calculated"
+    },
+    {
+      "wacc": "0.10",
+      "growth": "0.00",
+      "matched": true,
+      "status": "calculated"
+    },
+    {
+      "wacc": "0.10",
+      "growth": "0.02",
+      "matched": true,
+      "status": "calculated"
+    },
+    {
+      "wacc": "0.10",
+      "growth": "0.10",
+      "matched": true,
+      "status": "invalid_rate_pair"
+    },
+    {
+      "wacc": "0.12",
+      "growth": "-0.01",
+      "matched": true,
+      "status": "calculated"
+    },
+    {
+      "wacc": "0.12",
+      "growth": "0.00",
+      "matched": true,
+      "status": "calculated"
+    },
+    {
+      "wacc": "0.12",
+      "growth": "0.02",
+      "matched": true,
+      "status": "calculated"
+    },
+    {
+      "wacc": "0.12",
+      "growth": "0.10",
+      "matched": true,
+      "status": "calculated"
+    }
+  ],
+  "base_grid_match": true,
+  "flat_fcff_perpetuity_match": true,
+  "comparison_absolute_tolerance": "1E-40",
+  "scope": "Independent Decimal annual end-year arithmetic only; no workbook or source verification"
+}

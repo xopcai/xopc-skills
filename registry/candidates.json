@@ -2190,6 +2190,40 @@
         "No independent real-source model baseline",
         "Needs domain-expert review and omission-rate measurement"
       ]
+    },
+    {
+      "id": "anthropic-three-statement-modeling",
+      "scenarioId": "build-linked-three-statement-model",
+      "upstreamId": "anthropic-financial-services",
+      "skillPath": "plugins/vertical-plugins/financial-analysis/skills/3-statement-model",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "Owner-selected missing model-construction artifact",
+        "Explicit primary-source Apache-2.0 license",
+        "Formula/source and cross-link validation workflow"
+      ],
+      "gaps": [
+        "Upstream accounting/valuation assumptions require correction",
+        "No independent real-workbook no-Skill comparison or expert acceptance"
+      ]
+    },
+    {
+      "id": "anthropic-dcf-valuation-sensitivity",
+      "scenarioId": "model-dcf-valuation-and-sensitivity",
+      "upstreamId": "anthropic-financial-services",
+      "skillPath": "plugins/vertical-plugins/financial-analysis/skills/dcf-model",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "Owner-selected missing model-construction artifact",
+        "Explicit primary-source Apache-2.0 license",
+        "Formula/source and cross-link validation workflow"
+      ],
+      "gaps": [
+        "Upstream accounting/valuation assumptions require correction",
+        "No independent real-workbook no-Skill comparison or expert acceptance"
+      ]
     }
   ]
 }

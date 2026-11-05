@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "entity": "Synthetic ExampleCo",
+  "currency": "USD",
+  "unit": "millions",
+  "evidence": "Synthetic teaching case; not an actual company",
+  "opening_year": 2025,
+  "tolerance": "0.000001",
+  "opening": {
+    "cash": "100",
+    "ar": "50",
+    "inventory": "30",
+    "ppe": "200",
+    "other_assets": "20",
+    "ap": "40",
+    "other_liabilities": "10",
+    "debt": "100",
+    "contributed_capital": "150",
+    "retained_earnings": "100"
+  },
+  "periods": [
+    {
+      "year": 2026,
+      "income_statement": {
+        "revenue": "500",
+        "cost_of_sales": "200",
+        "operating_expenses": "150",
+        "da": "20",
+        "interest": "10",
+        "tax": "30",
+        "net_income": "90"
+      },
+      "cash_flow": {
+        "net_income": "90",
+        "da": "20",
+        "delta_ar": "10",
+        "delta_inventory": "5",
+        "delta_ap": "5",
+        "other_operating": "0",
+        "capex": "40",
+        "other_investing": "0",
+        "borrowings": "20",
+        "repayments": "10",
+        "equity_issued": "0",
+        "dividends": "30",
+        "other_financing": "0",
+        "cfo": "100",
+        "cfi": "-40",
+        "cff": "-20",
+        "ending_cash": "140"
+      },
+      "balance_sheet": {
+        "cash": "140",
+        "ar": "60",
+        "inventory": "35",
+        "ppe": "220",
+        "other_assets": "20",
+        "ap": "45",
+        "other_liabilities": "10",
+        "debt": "110",
+        "contributed_capital": "150",
+        "retained_earnings": "160"
+      },
+      "roll_forward": {
+        "ppe_depreciation": "20",
+        "ppe_other": "0",
+        "debt_other": "0",
+        "capital_other": "0",
+        "retained_earnings_other": "0"
+      }
+    },
+    {
+      "year": 2027,
+      "income_statement": {
+        "revenue": "600",
+        "cost_of_sales": "240",
+        "operating_expenses": "180",
+        "da": "22",
+        "interest": "11",
+        "tax": "37",
+        "net_income": "110"
+      },
+      "cash_flow": {
+        "net_income": "110",
+        "da": "22",
+        "delta_ar": "6",
+        "delta_inventory": "7",
+        "delta_ap": "3",
+        "other_operating": "0",
+        "capex": "50",
+        "other_investing": "0",
+        "borrowings": "0",
+        "repayments": "20",
+        "equity_issued": "10",
+        "dividends": "40",
+        "other_financing": "0",
+        "cfo": "122",
+        "cfi": "-50",
+        "cff": "-50",
+        "ending_cash": "162"
+      },
+      "balance_sheet": {
+        "cash": "162",
+        "ar": "66",
+        "inventory": "42",
+        "ppe": "248",
+        "other_assets": "20",
+        "ap": "48",
+        "other_liabilities": "10",
+        "debt": "90",
+        "contributed_capital": "160",
+        "retained_earnings": "230"
+      },
+      "roll_forward": {
+        "ppe_depreciation": "22",
+        "ppe_other": "0",
+        "debt_other": "0",
+        "capital_other": "0",
+        "retained_earnings_other": "0"
+      }
+    }
+  ]
+}

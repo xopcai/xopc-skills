@@ -1508,6 +1508,26 @@
       "briefPath": "briefs/draft-reviewed-legal-response.md",
       "targetOutcome": "依据适用且已批准的模板与核实事实准备法务回复草稿，标记升级事项、缺失信息和律师复核状态。",
       "priority": 15
+    },
+    {
+      "id": "build-linked-three-statement-model",
+      "title": "三表联动模型",
+      "domain": "integrated-financial-models",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/build-linked-three-statement-model.md",
+      "targetOutcome": "依据有来源的历史数据和明确预测假设建立或补全利润表、资产负债表及现金流量表，保留公式并核对跨表勾稽。",
+      "priority": 15
+    },
+    {
+      "id": "model-dcf-valuation-and-sensitivity",
+      "title": "DCF 估值与敏感性分析",
+      "domain": "business-valuation",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/model-dcf-valuation-and-sensitivity.md",
+      "targetOutcome": "基于明确假设建立 FCFF 折现估值、终值和企业到股权价值桥接，对敏感性格点完整重算并说明数据与方法限制。",
+      "priority": 15
     }
   ]
 }

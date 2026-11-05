@@ -1,0 +1,16 @@
+{
+  "mode": "adapted",
+  "repository": "https://github.com/anthropics/financial-services",
+  "commit": "60565064557ca77b12f62aa7877f365d111c129d",
+  "path": "plugins/vertical-plugins/financial-analysis/skills/dcf-model",
+  "license": "Apache-2.0",
+  "copyright": "Anthropic (upstream author)",
+  "licenseEvidence": "LICENSE",
+  "xopcChanges": [
+    "Distilled workflow into focused, provider-neutral references",
+    "Removed mandatory paid connectors, fixed dependency installers and repeated user checkpoints",
+    "Corrected net-debt WACC weights and unsupported retained-earnings/tax assumptions",
+    "Preserved formula-first workbook construction with honest recalculation limits",
+    "Added independent arithmetic helpers, bilingual metadata and trigger/task fixtures"
+  ]
+}

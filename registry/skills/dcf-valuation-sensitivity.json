@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 2,
+  "name": "dcf-valuation-sensitivity",
+  "path": "skills/business-valuation/dcf-valuation-sensitivity",
+  "version": "0.22.0",
+  "stage": "experimental",
+  "scenarioId": "model-dcf-valuation-and-sensitivity",
+  "origin": "xopc-adapted",
+  "license": "Apache-2.0",
+  "owner": "XOPC Skills Team",
+  "source": "skills/business-valuation/dcf-valuation-sensitivity/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "DCF Valuation and Sensitivity",
+      "description": "Build an assumption-driven FCFF enterprise DCF with a consistent discount convention, terminal value, equity bridge and fully recalculated sensitivity tables; separate modeled value from investment decisions."
+    },
+    "zh-CN": {
+      "displayName": "DCF 估值与敏感性分析",
+      "description": "基于明确假设建立 FCFF 折现估值、终值和企业到股权价值桥接，对敏感性格点完整重算并说明数据与方法限制。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "Supplied financial evidence and authorized workbook tools",
+      "Compatible spreadsheet recalculation engine for workbook acceptance",
+      "Python 3 standard library for local numerical helpers"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Independent financial-model expert acceptance",
+    "No-Skill baseline and real-workbook error/omission measurement",
+    "Cross-engine formula/recalculation tests on representative templates"
+  ]
+}

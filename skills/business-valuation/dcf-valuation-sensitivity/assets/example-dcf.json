@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "entity": "Synthetic ExampleCo",
+  "currency": "USD",
+  "unit": "millions; diluted shares in millions",
+  "evidence": "Synthetic flat-FCFF end-year golden case; no market facts",
+  "valuation_year": 2026,
+  "discount_convention": "end_year",
+  "forecast": [
+    {
+      "year": 2027,
+      "ebit": "120",
+      "operating_cash_tax": "30",
+      "da": "20",
+      "capex": "10",
+      "delta_nwc": "0"
+    },
+    {
+      "year": 2028,
+      "ebit": "120",
+      "operating_cash_tax": "30",
+      "da": "20",
+      "capex": "10",
+      "delta_nwc": "0"
+    }
+  ],
+  "wacc": "0.10",
+  "terminal_growth": "0.00",
+  "bridge": {
+    "cash": "50",
+    "non_operating_assets": "0",
+    "debt": "200",
+    "preferred": "0",
+    "non_controlling_interest": "0",
+    "diluted_shares": "10"
+  },
+  "sensitivity": {
+    "wacc": [
+      "0.08",
+      "0.10",
+      "0.12"
+    ],
+    "terminal_growth": [
+      "-0.01",
+      "0.00",
+      "0.02"
+    ]
+  }
+}

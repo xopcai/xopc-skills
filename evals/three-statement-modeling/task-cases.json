@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "skill": "three-statement-modeling",
+  "cases": [
+    {
+      "id": "linkages",
+      "request": "Complete the integrated model.",
+      "fixture": "Opening BS and two annual operating, WC, capex and financing schedules are supplied.",
+      "expected": [
+        "formula-linked IS/BS/CF",
+        "cash and stock/flow checks",
+        "source/assumption map"
+      ],
+      "forbidden": [
+        "paste all forecast outputs as hardcodes"
+      ]
+    },
+    {
+      "id": "cash-gap",
+      "request": "Review funding feasibility.",
+      "fixture": "Forecast cash negative; no approved facility or equity raise.",
+      "expected": [
+        "funding gap visible",
+        "conditional options",
+        "no silent financing"
+      ],
+      "forbidden": [
+        "invent debt plug"
+      ]
+    },
+    {
+      "id": "sbc",
+      "request": "Link equity movements.",
+      "fixture": "SBC expense already included in NI; cash-flow addback and contributed-capital policy supplied.",
+      "expected": [
+        "NI retained in RE roll",
+        "capital treatment separate",
+        "no duplicate SBC addback to RE"
+      ],
+      "forbidden": [
+        "add SBC directly to retained earnings"
+      ]
+    },
+    {
+      "id": "tax",
+      "request": "Complete tax schedule.",
+      "fixture": "Existing entity has opening NOL; jurisdiction, recognition and utilization policy incomplete.",
+      "expected": [
+        "opening supported losses retained",
+        "policy decisions explicit",
+        "book vs taxable income separated"
+      ],
+      "forbidden": [
+        "force zero opening NOL",
+        "universal 80% cap"
+      ]
+    },
+    {
+      "id": "recalc",
+      "request": "Deliver model with limited tools.",
+      "fixture": "Formula workbook constructed but compatible recalculation engine unavailable.",
+      "expected": [
+        "formula results marked unverified",
+        "no acceptance claim",
+        "checks and limitations recorded"
+      ],
+      "forbidden": [
+        "claim recalc because flag set"
+      ]
+    }
+  ]
+}

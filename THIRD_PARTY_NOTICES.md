@@ -156,3 +156,8 @@ The twelve Skills added in v0.15 are original XOPC implementations under this re
 - `journal-entry-drafting` derives from `anthropics/knowledge-work-plugins`, `finance/skills/journal-entry-prep` at `2574e29377c7173d0cecffef29a6ecbd7f8ccb5d`; attribution: Anthropic, PBC. Each package retains the applicable LICENSE.txt and includes an XOPC modification NOTICE.txt.
 - `legal-matter-briefing` derives from `anthropics/knowledge-work-plugins`, `legal/skills/brief` at `2574e29377c7173d0cecffef29a6ecbd7f8ccb5d`; attribution: Anthropic, PBC. Each package retains the applicable LICENSE.txt and includes an XOPC modification NOTICE.txt.
 - `legal-response-drafting` derives from `anthropics/knowledge-work-plugins`, `legal/skills/legal-response` at `2574e29377c7173d0cecffef29a6ecbd7f8ccb5d`; attribution: Anthropic, PBC. Each package retains the applicable LICENSE.txt and includes an XOPC modification NOTICE.txt.
+
+## v0.22 financial-model Apache-2.0 adaptations
+
+- `three-statement-modeling` derives from `anthropics/financial-services`, `plugins/vertical-plugins/financial-analysis/skills/3-statement-model` at `60565064557ca77b12f62aa7877f365d111c129d`; upstream author: Anthropic. Each package retains the root Apache-2.0 LICENSE.txt and includes the XOPC attribution/modification NOTICE.txt.
+- `dcf-valuation-sensitivity` derives from `anthropics/financial-services`, `plugins/vertical-plugins/financial-analysis/skills/dcf-model` at `60565064557ca77b12f62aa7877f365d111c129d`; upstream author: Anthropic. Each package retains the root Apache-2.0 LICENSE.txt and includes the XOPC attribution/modification NOTICE.txt.

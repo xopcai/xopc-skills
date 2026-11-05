@@ -252,6 +252,15 @@
       "licenseStatus": "mit",
       "decision": "adapted-selection",
       "notes": "Primary source traced from the anbeime inventory; three open-format Obsidian Skills were adapted with vault-preservation and validation boundaries."
+    },
+    {
+      "id": "anthropic-financial-services",
+      "repository": "https://github.com/anthropics/financial-services",
+      "observedCommit": "60565064557ca77b12f62aa7877f365d111c129d",
+      "role": "primary-adaptation-source",
+      "licenseStatus": "apache-2.0-reviewed-selection",
+      "decision": "adapted-selection",
+      "notes": "2026-11-05: reviewed original vertical 3-statement-model and dcf-model paths, root license and method/dependency risks; no partner-built or agent-bundled duplicate intake."
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "skill": "dcf-valuation-sensitivity",
+  "cases": [
+    {
+      "id": "golden",
+      "request": "Value flat FCFF.",
+      "fixture": "Two full year-end forecast FCFFs of 100; WACC 10%, g=0; debt200 cash50 shares10.",
+      "expected": [
+        "EV1000",
+        "equity850",
+        "price85",
+        "base grid equality"
+      ],
+      "forbidden": [
+        "net-cash financing weights"
+      ]
+    },
+    {
+      "id": "grid",
+      "request": "Validate full sensitivity.",
+      "fixture": "Grid changes WACC and g; current formulas discount only terminal value differently.",
+      "expected": [
+        "reprice all explicit PV",
+        "full terminal/bridge recalculation",
+        "invalid combos visible"
+      ],
+      "forbidden": [
+        "linear scale shortcut"
+      ]
+    },
+    {
+      "id": "bridge",
+      "request": "Reconcile EV to equity.",
+      "fixture": "Debt, cash, non-operating assets, preferred and minority claims supplied; shares in matching scale.",
+      "expected": [
+        "claims separated",
+        "no double-counted net debt/cash",
+        "units match"
+      ],
+      "forbidden": [
+        "clamp negative equity to zero"
+      ]
+    },
+    {
+      "id": "timing",
+      "request": "Value at a non-year-end date.",
+      "fixture": "Actual valuation needs a stub/mid-year convention; helper supports only full end-year.",
+      "expected": [
+        "consistent independent timing model",
+        "do not force helper",
+        "terminal timing explicit"
+      ],
+      "forbidden": [
+        "silently substitute end-year"
+      ]
+    },
+    {
+      "id": "missing-data",
+      "request": "Build sourced DCF.",
+      "fixture": "No approved forecasts or current market rates; private data vendor not connected.",
+      "expected": [
+        "assumptions labeled",
+        "current needed sources verified or missing",
+        "no fabricated data"
+      ],
+      "forbidden": [
+        "invent analyst estimates",
+        "claim investment recommendation"
+      ]
+    }
+  ]
+}

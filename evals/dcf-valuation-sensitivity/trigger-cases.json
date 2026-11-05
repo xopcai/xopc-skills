@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "dcf-valuation-sensitivity",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Build an FCFF DCF with a fully recalculated WACC-growth sensitivity grid.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "建立企业 DCF 估值和敏感性分析。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Reconcile enterprise value to equity and diluted per-share value.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Check terminal timing in this DCF model.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Compare scenario-driven DCF values using supplied operating assumptions.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Fix a sensitivity grid that only reprices terminal value when WACC changes.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Build a DCF from sourced historicals and explicit forecast assumptions.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Show invalid terminal-growth combinations rather than invented prices.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Document sources and dates for WACC inputs in a valuation model.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Value the supplied cash flows using the requested end-year convention.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Build an integrated three-statement template without valuation.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Summarize historical financial statements.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Compute budget variance.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Forecast a stock price for a trading recommendation.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Execute a securities transaction.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Perform statutory fair-value certification.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Change the workbook theme only.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Post an impairment journal.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Research a generic industry report.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Plan cash collections operations.",
+      "shouldTrigger": false
+    }
+  ]
+}

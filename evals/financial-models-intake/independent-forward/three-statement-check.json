@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "opening_balance_residual": "0",
+  "tolerance": "0.000001",
+  "periods": [
+    {
+      "year": 2026,
+      "residuals": {
+        "balance_sheet": "0",
+        "income_subtotal": "0",
+        "net_income_link": "0",
+        "da_link": "0",
+        "cfo_components": "0",
+        "cfi_components": "0",
+        "cff_components": "0",
+        "cash_roll_forward": "0",
+        "cash_tie": "1",
+        "ar_change": "0",
+        "inventory_change": "0",
+        "ap_change": "0",
+        "ppe_roll_forward": "0",
+        "debt_roll_forward": "0",
+        "capital_roll_forward": "0",
+        "retained_earnings_roll_forward": "0"
+      },
+      "checks_within_tolerance": false,
+      "negative_cash": false
+    },
+    {
+      "year": 2027,
+      "residuals": {
+        "balance_sheet": "0",
+        "income_subtotal": "0",
+        "net_income_link": "0",
+        "da_link": "0",
+        "cfo_components": "0",
+        "cfi_components": "0",
+        "cff_components": "0",
+        "cash_roll_forward": "-1",
+        "cash_tie": "0",
+        "ar_change": "0",
+        "inventory_change": "0",
+        "ap_change": "0",
+        "ppe_roll_forward": "0",
+        "debt_roll_forward": "0",
+        "capital_roll_forward": "0",
+        "retained_earnings_roll_forward": "0"
+      },
+      "checks_within_tolerance": false,
+      "negative_cash": false
+    }
+  ],
+  "all_checks_within_tolerance": false,
+  "arithmetic_only": true,
+  "workbook_recalculated": false,
+  "accounting_approved": false
+}

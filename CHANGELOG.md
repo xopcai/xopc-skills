@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.22.0 - 2026-11-05
+
+- Added two user-selected Experimental skills adapted from pinned Apache-2.0 Anthropic Financial Services sources: three-statement modeling and DCF valuation/sensitivity.
+- Added formula-first workflows, source/assumption handoffs, explicit method/runtime limits and corrections for net-debt financing weights and unsupported equity/tax assumptions.
+- Added local cross-statement residual checks and full annual end-year FCFF DCF/sensitivity calculations using Python standard library only.
+- Added 40 trigger fixtures, 10 task fixtures and 17 executable numerical golden, failure and metamorphic tests. Catalog total: 172 skills.
+
 ## 0.21.0 - 2026-11-05
 
 - Added six user-selected Experimental skills: support knowledge articles, change request planning, account reconciliation, journal entry drafting, legal matter briefing and legal response drafting.
