@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "name": "support-knowledge-article",
+  "path": "skills/support-knowledge/support-knowledge-article",
+  "version": "0.21.0",
+  "stage": "experimental",
+  "scenarioId": "draft-support-knowledge-article",
+  "origin": "xopc-adapted",
+  "license": "Apache-2.0",
+  "owner": "XOPC Skills Team",
+  "source": "skills/support-knowledge/support-knowledge-article/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "Support Knowledge Article",
+      "description": "Draft or revise a focused FAQ, how-to, troubleshooting or known-issue article from verified resolutions, preserving applicability, sources and publication review."
+    },
+    "zh-CN": {
+      "displayName": "FAQ 与帮助文章撰写",
+      "description": "把已核实的问题和解决方法整理为 FAQ、操作指南、故障排查或已知问题文章，保留适用范围和发布审核。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "User-supplied artifacts or authorized read-only sources"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Independent real-source no-Skill comparison",
+    "Accounting/legal or domain-expert acceptance as applicable",
+    "Measured source omission and incorrect-conclusion rates"
+  ]
+}

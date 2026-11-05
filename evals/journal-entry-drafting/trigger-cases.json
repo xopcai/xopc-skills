@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "journal-entry-drafting",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Prepare an unposted journal draft from this approved accrual schedule.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "依据提供的会计政策准备借贷分录草稿。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Check debit-credit equality for this proposed journal.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Draft a prepaid allocation entry with calculation support.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Review period and account mappings in this draft voucher.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Prepare an expense accrual proposal with source attachments.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Identify unsupported lines in this journal draft.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Check whether the reversal instruction is supported by policy.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Flag duplicate transaction support in a draft journal.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Prepare reviewer notes for an unbalanced entry without inserting a plug.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Post the entry into ERP.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Choose our accounting policy from scratch.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Determine tax treatment for an unknown jurisdiction.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Reconcile bank and cash account balances.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Match invoices with receipts.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Prepare statutory financial statements.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Analyze budget versus actuals.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Reopen the closed accounting period.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Recommend an investment.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Pay all outstanding invoices.",
+      "shouldTrigger": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "entity": "ExampleCo",
+  "account": "cash-main",
+  "currency": "CNY",
+  "cutoff": "2026-10-31",
+  "bank_balance": "1000.00",
+  "book_balance": "1040.00",
+  "adjustments": [
+    {
+      "id": "D1",
+      "side": "bank",
+      "category": "timing",
+      "amount": "100.00",
+      "evidence": "statement-note:deposit-1"
+    },
+    {
+      "id": "P1",
+      "side": "bank",
+      "category": "timing",
+      "amount": "-50.00",
+      "evidence": "payment-register:1"
+    },
+    {
+      "id": "I1",
+      "side": "book",
+      "category": "correction",
+      "amount": "20.00",
+      "evidence": "statement:interest"
+    },
+    {
+      "id": "F1",
+      "side": "book",
+      "category": "correction",
+      "amount": "-10.00",
+      "evidence": "statement:fee"
+    }
+  ],
+  "unresolved_items": [
+    "U1-evidence-gap"
+  ]
+}

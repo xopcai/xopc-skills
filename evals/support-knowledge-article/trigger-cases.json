@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "support-knowledge-article",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Turn this resolved support ticket into a public help article.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "把已核实的解决方法整理成 FAQ。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Draft a how-to with prerequisites and success checks.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Revise this troubleshooting article for the supplied product version.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Document this known issue without inventing a fix date.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Create a customer-facing article and separate internal reviewer notes.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Update an overlapping knowledge article from this verified resolution.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Prepare a help-center draft from repeated export errors.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Write an article that distinguishes a temporary workaround from a fix.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "List which steps in this support article still need verification.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Curate the entire knowledge-base corpus.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Answer a cross-source company strategy question.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Triage and assign this incoming support ticket.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Write a marketing campaign.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Publish an article automatically.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Diagnose and fix the underlying production bug.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Generate release notes from commits.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Translate an existing article without revising its substance.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Summarize an unrelated contract.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Create a survey form.",
+      "shouldTrigger": false
+    }
+  ]
+}

@@ -243,7 +243,8 @@
         "curate-knowledge-base",
         "convert-documents-to-markdown",
         "prepare-work-context-handoff",
-        "obsidian-authoring"
+        "obsidian-authoring",
+        "draft-support-knowledge-article"
       ],
       "skills": [
         "workspace-knowledge-synthesis",
@@ -252,7 +253,8 @@
         "work-context-handoff",
         "obsidian-markdown",
         "json-canvas",
-        "obsidian-bases"
+        "obsidian-bases",
+        "support-knowledge-article"
       ]
     },
     {
@@ -282,7 +284,8 @@
         "market-revenue-operations",
         "prepare-structured-hiring-interview",
         "plan-team-resource-capacity",
-        "translate-features-into-outcome-roadmap"
+        "translate-features-into-outcome-roadmap",
+        "prepare-change-request"
       ],
       "skills": [
         "weekly-planning-review",
@@ -307,7 +310,8 @@
         "revops",
         "structured-interview-planning",
         "team-capacity-planning",
-        "outcome-roadmap-planning"
+        "outcome-roadmap-planning",
+        "change-request-planning"
       ]
     },
     {
@@ -350,7 +354,11 @@
         "market-marketing-strategy",
         "market-product-marketing-strategy",
         "market-marketing-psychology",
-        "contract-risk-review"
+        "contract-risk-review",
+        "reconcile-account-balances",
+        "draft-supported-journal-entry",
+        "brief-legal-matter",
+        "draft-reviewed-legal-response"
       ],
       "skills": [
         "document-requirements-review",
@@ -370,7 +378,11 @@
         "product-pricing",
         "product-marketing",
         "marketing-psychology",
-        "contract-risk-review"
+        "contract-risk-review",
+        "account-reconciliation",
+        "journal-entry-drafting",
+        "legal-matter-briefing",
+        "legal-response-drafting"
       ]
     },
     {

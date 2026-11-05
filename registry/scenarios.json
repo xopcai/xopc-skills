@@ -1448,6 +1448,66 @@
       "briefPath": "briefs/translate-features-into-outcome-roadmap.md",
       "targetOutcome": "将功能清单转化为保留原始承诺、指标口径与不确定性的产品成果路线图",
       "priority": 14
+    },
+    {
+      "id": "draft-support-knowledge-article",
+      "title": "FAQ 与帮助文章撰写",
+      "domain": "support-knowledge",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/draft-support-knowledge-article.md",
+      "targetOutcome": "把已核实的问题和解决方法整理为 FAQ、操作指南、故障排查或已知问题文章，保留适用范围和发布审核。",
+      "priority": 15
+    },
+    {
+      "id": "prepare-change-request",
+      "title": "流程变更申请",
+      "domain": "change-management",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/prepare-change-request.md",
+      "targetOutcome": "准备包含影响、依赖、实施步骤、沟通、失败触发条件和恢复验证的流程或系统变更审批材料。",
+      "priority": 15
+    },
+    {
+      "id": "reconcile-account-balances",
+      "title": "银行与总账对账",
+      "domain": "finance-reconciliation",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/reconcile-account-balances.md",
+      "targetOutcome": "核对银行、总账或明细账余额，区分有证据的调节项与未解释差异，形成可复算的对账底稿。",
+      "priority": 15
+    },
+    {
+      "id": "draft-supported-journal-entry",
+      "title": "记账凭证草稿",
+      "domain": "journal-preparation",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/draft-supported-journal-entry.md",
+      "targetOutcome": "依据已提供的会计政策和科目表准备分录草稿，核对借贷、期间、计算依据、附件和复核要求。",
+      "priority": 15
+    },
+    {
+      "id": "brief-legal-matter",
+      "title": "法律事项简报",
+      "domain": "legal-matters",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/brief-legal-matter.md",
+      "targetOutcome": "整理有来源的法律事项背景、时间线、事实与主张、版本冲突、已有承诺和待律师确认的问题。",
+      "priority": 15
+    },
+    {
+      "id": "draft-reviewed-legal-response",
+      "title": "法务请求回复草稿",
+      "domain": "legal-correspondence",
+      "stage": "experimental",
+      "strategy": "adapt",
+      "briefPath": "briefs/draft-reviewed-legal-response.md",
+      "targetOutcome": "依据适用且已批准的模板与核实事实准备法务回复草稿，标记升级事项、缺失信息和律师复核状态。",
+      "priority": 15
     }
   ]
 }

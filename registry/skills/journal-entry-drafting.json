@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 2,
+  "name": "journal-entry-drafting",
+  "path": "skills/journal-preparation/journal-entry-drafting",
+  "version": "0.21.0",
+  "stage": "experimental",
+  "scenarioId": "draft-supported-journal-entry",
+  "origin": "xopc-adapted",
+  "license": "Apache-2.0",
+  "owner": "XOPC Skills Team",
+  "source": "skills/journal-preparation/journal-entry-drafting/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "Journal Entry Drafting",
+      "description": "Draft supported journal entries under supplied accounting policies with account mappings, debit-credit checks, period, calculation support and review requirements."
+    },
+    "zh-CN": {
+      "displayName": "记账凭证草稿",
+      "description": "依据已提供的会计政策和科目表准备分录草稿，核对借贷、期间、计算依据、附件和复核要求。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "User-supplied artifacts or authorized read-only sources",
+      "Python 3 standard library for local arithmetic checks"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Independent real-source no-Skill comparison",
+    "Accounting/legal or domain-expert acceptance as applicable",
+    "Measured source omission and incorrect-conclusion rates"
+  ]
+}

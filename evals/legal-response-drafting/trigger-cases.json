@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "legal-response-drafting",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Draft a response to this privacy inquiry using the approved template.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "依据适用模板准备法务请求回复草稿。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Check escalation triggers before drafting this vendor legal reply.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Prepare a counsel-review response packet for this subpoena inquiry.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Draft an acknowledgment without promising data deletion.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Identify missing template variables in this legal response.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Prepare a conservative response draft for counsel when facts conflict.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Check template version and jurisdiction before drafting a legal reply.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Separate recipient language and internal legal escalation notes.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Prepare a draft response to a data-access request with an unverified deadline.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Send the legal response now.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Delete the requester’s data.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Redact a supplied PDF.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Review the contract clause by clause.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Write an ordinary customer email without legal requirements.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Prepare an internal legal matter chronology.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Decide whether we must obey an unknown jurisdiction’s subpoena.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Guarantee a template is legally enforceable.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "File a court response.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Sign the contract on behalf of the company.",
+      "shouldTrigger": false
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-11-03",
+  "reviewedAt": "2026-11-05",
   "candidates": [
     {
       "id": "callstack-react-native-best-practices",
@@ -2087,6 +2087,108 @@
       "gaps": [
         "Provisional user demand; no measured baseline",
         "Needs independent domain acceptance and omission evaluation"
+      ]
+    },
+    {
+      "id": "anthropic-support-knowledge-article",
+      "scenarioId": "draft-support-knowledge-article",
+      "upstreamId": "anthropic-knowledge-work-plugins",
+      "skillPath": "customer-support/skills/kb-article",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "User-selected workplace task",
+        "First-party domain workflow with explicit Apache-2.0 source",
+        "Distinct artifact relative to existing owners"
+      ],
+      "gaps": [
+        "No independent real-source model baseline",
+        "Needs domain-expert review and omission-rate measurement"
+      ]
+    },
+    {
+      "id": "anthropic-change-request-planning",
+      "scenarioId": "prepare-change-request",
+      "upstreamId": "anthropic-knowledge-work-plugins",
+      "skillPath": "operations/skills/change-request",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "User-selected workplace task",
+        "First-party domain workflow with explicit Apache-2.0 source",
+        "Distinct artifact relative to existing owners"
+      ],
+      "gaps": [
+        "No independent real-source model baseline",
+        "Needs domain-expert review and omission-rate measurement"
+      ]
+    },
+    {
+      "id": "anthropic-account-reconciliation",
+      "scenarioId": "reconcile-account-balances",
+      "upstreamId": "anthropic-knowledge-work-plugins",
+      "skillPath": "finance/skills/reconciliation",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "User-selected workplace task",
+        "First-party domain workflow with explicit Apache-2.0 source",
+        "Distinct artifact relative to existing owners"
+      ],
+      "gaps": [
+        "No independent real-source model baseline",
+        "Needs domain-expert review and omission-rate measurement"
+      ]
+    },
+    {
+      "id": "anthropic-journal-entry-drafting",
+      "scenarioId": "draft-supported-journal-entry",
+      "upstreamId": "anthropic-knowledge-work-plugins",
+      "skillPath": "finance/skills/journal-entry-prep",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "User-selected workplace task",
+        "First-party domain workflow with explicit Apache-2.0 source",
+        "Distinct artifact relative to existing owners"
+      ],
+      "gaps": [
+        "No independent real-source model baseline",
+        "Needs domain-expert review and omission-rate measurement"
+      ]
+    },
+    {
+      "id": "anthropic-legal-matter-briefing",
+      "scenarioId": "brief-legal-matter",
+      "upstreamId": "anthropic-knowledge-work-plugins",
+      "skillPath": "legal/skills/brief",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "User-selected workplace task",
+        "First-party domain workflow with explicit Apache-2.0 source",
+        "Distinct artifact relative to existing owners"
+      ],
+      "gaps": [
+        "No independent real-source model baseline",
+        "Needs domain-expert review and omission-rate measurement"
+      ]
+    },
+    {
+      "id": "anthropic-legal-response-drafting",
+      "scenarioId": "draft-reviewed-legal-response",
+      "upstreamId": "anthropic-knowledge-work-plugins",
+      "skillPath": "legal/skills/legal-response",
+      "decision": "adapt-evaluate",
+      "status": "implemented-experimental",
+      "strengths": [
+        "User-selected workplace task",
+        "First-party domain workflow with explicit Apache-2.0 source",
+        "Distinct artifact relative to existing owners"
+      ],
+      "gaps": [
+        "No independent real-source model baseline",
+        "Needs domain-expert review and omission-rate measurement"
       ]
     }
   ]

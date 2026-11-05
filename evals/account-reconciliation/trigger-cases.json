@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "account-reconciliation",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Reconcile this bank statement against the cash ledger.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "核对总账和应收明细账的期末余额。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Prepare a bank reconciliation with deposits in transit.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Separate timing differences and correction proposals in this reconciliation.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Review unresolved items even though adjusted totals agree.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Find duplicated reconciling items in the supplied workpaper.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Reconcile intercompany balances without hiding currency differences.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Check signed bank and book adjustments using exact decimals.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Prepare an aging follow-up list for these reconciliation items.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Report a remaining unexplained account balance difference.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Match receipts to expense invoices.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Post a correcting journal to the ledger.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Create an unposted journal entry from policy.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Analyze budget variance.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Review overall month-end readiness.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Give a tax filing decision.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Predict stock returns.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Create a dashboard visualization.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Initiate a bank transfer.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Write off every unexplained difference.",
+      "shouldTrigger": false
+    }
+  ]
+}

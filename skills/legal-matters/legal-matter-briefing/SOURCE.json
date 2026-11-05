@@ -1,0 +1,16 @@
+{
+  "mode": "adapted",
+  "repository": "https://github.com/anthropics/knowledge-work-plugins",
+  "commit": "2574e29377c7173d0cecffef29a6ecbd7f8ccb5d",
+  "path": "legal/skills/brief",
+  "license": "Apache-2.0",
+  "copyright": "Anthropic, PBC",
+  "licenseEvidence": "legal/LICENSE",
+  "xopcChanges": [
+    "Rewrote for a single provider-neutral draft/review artifact",
+    "Removed automatic connector writes, fixed command variables and unsupported blanket assumptions",
+    "Added provenance, uncertainty, confidentiality and authorization boundaries",
+    "Added bilingual metadata, 10+10 triggers and five task fixtures",
+    "Added XOPC-authored local financial arithmetic helpers where applicable"
+  ]
+}

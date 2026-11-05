@@ -22,11 +22,13 @@ templates/            场景简报和上游适配记录模板
 tooling/              仓库校验与后续评测工具
 ```
 
-当前发布线为 `v0.20 experimental`，包含 13 个中英双语功能分类、105 个细粒度场景目录、145 个场景和 164 个互斥 Skill。Experimental 表示结构、来源、安全边界和基础评测资产已通过仓库门禁，允许通过真实使用继续验证；它不等于已获得真实用户 baseline 的 stable 推荐。
+当前发布线为 `v0.21 experimental`，包含 13 个中英双语功能分类、111 个细粒度场景目录、151 个场景和 170 个互斥 Skill。Experimental 表示结构、来源、安全边界和基础评测资产已通过仓库门禁，允许通过真实使用继续验证；它不等于已获得真实用户 baseline 的 stable 推荐。
 
 ## 当前能力
 
-机器可读的功能分类以 [分类 registry](registry/categories.json) 为唯一事实来源，完整能力清单以 [Skill registry](registry/skills/) 为准。分类只服务 Store 浏览和筛选，具体触发与质量边界仍由 105 个场景目录维护；每个分类的容量上限为 50 个 Skill。映射见 [分类体系](docs/category-taxonomy.md)、[场景目录](skills/README.md) 和 [能力边界图](docs/scenario-capability-map.md)。
+机器可读的功能分类以 [分类 registry](registry/categories.json) 为唯一事实来源，完整能力清单以 [Skill registry](registry/skills/) 为准。分类只服务 Store 浏览和筛选，具体触发与质量边界仍由 111 个场景目录维护；每个分类的容量上限为 50 个 Skill。映射见 [分类体系](docs/category-taxonomy.md)、[场景目录](skills/README.md) 和 [能力边界图](docs/scenario-capability-map.md)。
+
+v0.21 按普通办公、财务和法务任务补充 FAQ/帮助文章、流程变更申请、银行与总账对账、记账凭证草稿、法律事项简报和法务回复草稿 6 个能力。新增本地精确金额检查器、120 条触发用例、30 个任务 fixture 和 13 项可执行检查；范围、来源和验证限制见 [办公财务法务接入审计](docs/office-finance-legal-intake-2026-11.md)。
 
 v0.20 补充数据分析交付质检、结构化招聘面试、团队容量规划和产品成果路线图 4 个非 React 能力，来自 Anthropic Knowledge Work Plugins 与 Pawel Huryn PM Skills 的固定开源版本。新增本地容量计算器、可执行验收样例、80 条触发用例与 20 个任务 fixture，选择与验证范围见 [跨领域接入审计](docs/cross-domain-skills-intake-2026-11.md)。
 
@@ -82,7 +84,7 @@ npm run check:voltagent
 npm run test:store-release
 ```
 
-校验器检查 registry 数据、场景目录、来源与许可证、Skill 基础规范、引用文件、每个 Skill 的 10+10 触发集和至少 5 个任务 fixture。脚本测试使用本地 mock 验证 Model Gateway、Connector 安全、Notebook 模板与覆盖保护、GitHub Actions 日志解析，以及安全所有权分析；跨领域检查另验证容量计算器、分析算例、面试时间与覆盖、路线图映射和承诺保留。它们不替代真实任务 baseline。
+校验器检查 registry 数据、场景目录、来源与许可证、Skill 基础规范、引用文件、每个 Skill 的 10+10 触发集和至少 5 个任务 fixture。脚本测试使用本地 mock 验证 Model Gateway、Connector 安全、Notebook 模板与覆盖保护、GitHub Actions 日志解析，以及安全所有权分析；跨领域检查另验证容量计算器、分析算例、面试时间与覆盖、路线图映射和承诺保留。新增财务检查验证精确调节余额、借贷、日期与输入错误，办公/法务样例检查来源、批准状态和未确认事项保留。它们不替代真实任务 baseline。
 
 ## 发布到 XOPC Store
 

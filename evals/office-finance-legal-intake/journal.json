@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "entity": "ExampleCo",
+  "period": "2026-10",
+  "posting_date": "2026-10-31",
+  "currency": "CNY",
+  "memo": "Draft service accrual; unposted",
+  "allowed_accounts": [
+    "expense-service",
+    "accrued-liability"
+  ],
+  "lines": [
+    {
+      "id": "L1",
+      "account": "expense-service",
+      "debit": "125.50",
+      "credit": "0",
+      "evidence": "receipt:S1;policy:P1"
+    },
+    {
+      "id": "L2",
+      "account": "accrued-liability",
+      "debit": "0",
+      "credit": "125.50",
+      "evidence": "receipt:S1;policy:P1"
+    }
+  ]
+}

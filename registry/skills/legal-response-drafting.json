@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "name": "legal-response-drafting",
+  "path": "skills/legal-correspondence/legal-response-drafting",
+  "version": "0.21.0",
+  "stage": "experimental",
+  "scenarioId": "draft-reviewed-legal-response",
+  "origin": "xopc-adapted",
+  "license": "Apache-2.0",
+  "owner": "XOPC Skills Team",
+  "source": "skills/legal-correspondence/legal-response-drafting/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "Legal Response Drafting",
+      "description": "Draft a legal-inquiry response using an approved applicable template and verified facts, with escalation checks, unresolved variables and counsel-review status."
+    },
+    "zh-CN": {
+      "displayName": "法务请求回复草稿",
+      "description": "依据适用且已批准的模板与核实事实准备法务回复草稿，标记升级事项、缺失信息和律师复核状态。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "User-supplied artifacts or authorized read-only sources"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Independent real-source no-Skill comparison",
+    "Accounting/legal or domain-expert acceptance as applicable",
+    "Measured source omission and incorrect-conclusion rates"
+  ]
+}

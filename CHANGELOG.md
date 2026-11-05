@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.21.0 - 2026-11-05
+
+- Added six user-selected Experimental skills: support knowledge articles, change request planning, account reconciliation, journal entry drafting, legal matter briefing and legal response drafting.
+- Adapted pinned Apache-2.0 Anthropic sources with source/modification notices, bilingual metadata, review boundaries, focused references and reusable deliverable templates.
+- Added exact-decimal local bank/book and journal arithmetic helpers; checks do not confer accounting approval or posting authorization.
+- Added 120 trigger fixtures, 30 task fixtures and 13 executable local checks covering financial input/arithmetic failures and authored office/legal acceptance artifacts. Catalog total: 170 skills.
+
 ## 0.20.0 - 2026-11-03
 
 - Added four Experimental, non-React workplace workflows: analysis quality review, structured hiring interview planning, team capacity planning and outcome roadmap planning.

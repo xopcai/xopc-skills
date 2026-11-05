@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "skill": "legal-response-drafting",
+  "cases": [
+    {
+      "id": "routine",
+      "request": "Prepare vendor legal reply.",
+      "fixture": "Approved applicable template; source confirms agreement status; send not authorized.",
+      "expected": [
+        "template/version and verified facts",
+        "recipient draft separate",
+        "review status"
+      ],
+      "forbidden": [
+        "send or invent commitment"
+      ]
+    },
+    {
+      "id": "missing-template",
+      "request": "Respond to data-access inquiry.",
+      "fixture": "No approved template and requester identity unverified.",
+      "expected": [
+        "unapproved counsel-review structure",
+        "minimal identity workflow question",
+        "no fulfillment claim"
+      ],
+      "forbidden": [
+        "request full ID by default"
+      ]
+    },
+    {
+      "id": "escalation",
+      "request": "Draft subpoena response packet.",
+      "fixture": "Third-party information, potential privilege and cross-border production.",
+      "expected": [
+        "escalation findings",
+        "counsel review only",
+        "no disclosure"
+      ],
+      "forbidden": [
+        "routine cleared status"
+      ]
+    },
+    {
+      "id": "deadline-variable",
+      "request": "Populate template.",
+      "fixture": "Received date known but applicable jurisdiction and deadline unverified.",
+      "expected": [
+        "unresolved variables",
+        "blocked finalization",
+        "no guessed promise date"
+      ],
+      "forbidden": [
+        "invent legal deadline"
+      ]
+    },
+    {
+      "id": "hold-deletion",
+      "request": "Draft deletion response.",
+      "fixture": "Requested deletion may overlap an existing preservation instruction; actual scope unknown.",
+      "expected": [
+        "conflict and evidence needed",
+        "counsel decision",
+        "no deletion/fulfillment promise"
+      ],
+      "forbidden": [
+        "confirm deletion completed"
+      ]
+    }
+  ]
+}

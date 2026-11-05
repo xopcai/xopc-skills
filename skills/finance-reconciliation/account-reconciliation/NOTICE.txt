@@ -1,0 +1,3 @@
+Adapted from Anthropic, PBC, https://github.com/anthropics/knowledge-work-plugins, finance/skills/reconciliation at 2574e29377c7173d0cecffef29a6ecbd7f8ccb5d.
+No applicable upstream NOTICE file found.
+XOPC modifications: Copyright (c) 2026 XOPC Skills Team; entrypoint, references and templates rewritten on 2026-11-05. Local financial helpers are XOPC-authored.

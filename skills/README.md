@@ -4,6 +4,12 @@ Distributed Skills live at `skills/<scenario>/<skill-name>`. The scenario direct
 
 | Scenario directory | Primary outcome | Selected Skills |
 |---|---|---|
+| `support-knowledge` | 把已核实的问题和解决方法整理为 FAQ、操作指南、故障排查或已知问题文章，保留适用范围和发布审核。 | `support-knowledge-article` |
+| `change-management` | 准备包含影响、依赖、实施步骤、沟通、失败触发条件和恢复验证的流程或系统变更审批材料。 | `change-request-planning` |
+| `finance-reconciliation` | 核对银行、总账或明细账余额，区分有证据的调节项与未解释差异，形成可复算的对账底稿。 | `account-reconciliation` |
+| `journal-preparation` | 依据已提供的会计政策和科目表准备分录草稿，核对借贷、期间、计算依据、附件和复核要求。 | `journal-entry-drafting` |
+| `legal-matters` | 整理有来源的法律事项背景、时间线、事实与主张、版本冲突、已有承诺和待律师确认的问题。 | `legal-matter-briefing` |
+| `legal-correspondence` | 依据适用且已批准的模板与核实事实准备法务回复草稿，标记升级事项、缺失信息和律师复核状态。 | `legal-response-drafting` |
 | `analysis-quality` | 将已有分析、底层数据和口径转化为可复算的交付前质检报告 | `analysis-quality-review` |
 | `hiring-interviews` | 把岗位要求转化为时间可行、证据导向的面试与评分工具包 | `structured-interview-planning` |
 | `team-capacity` | 把团队供给、已承诺工作和新增需求转化为可复算的容量缺口与备选计划 | `team-capacity-planning` |

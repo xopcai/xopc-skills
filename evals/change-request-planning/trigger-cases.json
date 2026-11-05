@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "change-request-planning",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Prepare an approval package for changing our expense process.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "整理流程变更影响、实施和恢复计划。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Draft a system change request for review without deploying it.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Document stakeholders and training for this planned process transition.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "Define stop conditions for a proposed staged rollout.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Prepare recovery and verification for this change request.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Review whether this process change can actually be rolled back.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Build a communication draft for the attached change plan.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Summarize missing approvals for a proposed change.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Create a change request with dependencies and acceptance evidence.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Deploy this code change now.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Write a permanent SOP from observed operations.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Coordinate an ongoing production outage.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Approve the change on behalf of the board.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Analyze a code diff against requirements.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Make a personal weekly plan.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Resolve a Git merge conflict.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Send staff announcements.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Build a new financial model.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Calculate a bank reconciliation.",
+      "shouldTrigger": false
+    }
+  ]
+}

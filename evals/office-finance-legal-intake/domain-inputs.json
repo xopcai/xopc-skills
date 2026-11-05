@@ -1,0 +1,53 @@
+{
+  "support": {
+    "sources": [
+      {
+        "id": "T1",
+        "version": "2.4",
+        "role": "admin",
+        "path": "Reports > Export",
+        "result": "CSV download",
+        "fix_eta": null
+      }
+    ],
+    "audience": "public",
+    "internal_note": "Synthetic private reviewer note; not for public copy"
+  },
+  "change": {
+    "source_id": "C1",
+    "approval": "pending",
+    "irreversible_effect": "Previously sent notices cannot be unsent",
+    "restorable_backup_verified": false
+  },
+  "matter": {
+    "records": [
+      {
+        "id": "M1",
+        "type": "allegation",
+        "event_date": "2026-10-30",
+        "text": "Supplier alleges delivery."
+      },
+      {
+        "id": "M2",
+        "type": "receipt",
+        "event_date": "2026-11-01",
+        "text": "Receipt records delivery."
+      },
+      {
+        "id": "M3",
+        "type": "supplied-date",
+        "date": "2026-11-12",
+        "rule_verified": false
+      }
+    ],
+    "missing_sources": [
+      "annex-A"
+    ]
+  },
+  "response": {
+    "template": null,
+    "identity_verified": false,
+    "preservation_conflict": true,
+    "deadline_verified": false
+  }
+}

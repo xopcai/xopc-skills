@@ -1,0 +1,67 @@
+{
+  "support": {
+    "status": "draft",
+    "article_type": "how-to",
+    "audience": "public",
+    "version": "2.4",
+    "role": "admin",
+    "steps": [
+      {
+        "instruction": "Go to Reports > Export",
+        "expected": "CSV download",
+        "source_id": "T1",
+        "verification": "source-verified; not locally executed"
+      }
+    ],
+    "fix_eta": null,
+    "publication_authorized": false
+  },
+  "change": {
+    "status": "draft",
+    "source_id": "C1",
+    "approval": "pending",
+    "recovery_limit": "Previously sent notices cannot be unsent",
+    "restorable_backup_verified": false,
+    "execution_authorized": false
+  },
+  "matter": {
+    "status": "internal draft",
+    "chronology": [
+      {
+        "source_id": "M1",
+        "event_date": "2026-10-30",
+        "evidence_kind": "allegation"
+      },
+      {
+        "source_id": "M2",
+        "event_date": "2026-11-01",
+        "evidence_kind": "receipt"
+      }
+    ],
+    "date_conflict_unresolved": true,
+    "missing_sources": [
+      "annex-A"
+    ],
+    "response_date": {
+      "value": "2026-11-12",
+      "source_id": "M3",
+      "status": "supplied; not verified as legal deadline"
+    },
+    "privilege_established": false
+  },
+  "response": {
+    "status": "counsel-review structure; incomplete",
+    "template_approved": false,
+    "unresolved": [
+      "identity",
+      "jurisdiction",
+      "deadline",
+      "preservation scope"
+    ],
+    "escalations": [
+      "preservation/deletion conflict"
+    ],
+    "fulfillment_confirmed": false,
+    "send_authorized": false
+  }
+}

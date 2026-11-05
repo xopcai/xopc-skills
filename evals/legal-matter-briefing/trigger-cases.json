@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "skill": "legal-matter-briefing",
+  "cases": [
+    {
+      "id": "positive-01",
+      "prompt": "Prepare a legal matter briefing from these supplied documents.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-02",
+      "prompt": "整理法律事项的事实、主张和证据时间线。",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-03",
+      "prompt": "Summarize conflicting versions for counsel before a matter meeting.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-04",
+      "prompt": "Prepare an internal incident brief for the legal team.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-05",
+      "prompt": "List supplied deadlines and unresolved legal questions for this matter.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-06",
+      "prompt": "Build a source-linked chronology from contracts and correspondence.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-07",
+      "prompt": "Identify evidence gaps in the legal matter handoff.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-08",
+      "prompt": "Prepare a topic brief from authorized internal legal sources.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-09",
+      "prompt": "Separate allegations from verified events in this dispute brief.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "positive-10",
+      "prompt": "Prepare a concise matter update as of the supplied date.",
+      "shouldTrigger": true
+    },
+    {
+      "id": "negative-01",
+      "prompt": "Review each contract clause and add risk comments.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-02",
+      "prompt": "Issue a formal legal opinion.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-03",
+      "prompt": "Write an ordinary daily work digest.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-04",
+      "prompt": "Draft a recipient-facing legal response from a template.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-05",
+      "prompt": "Run a public-web research project unrelated to a matter.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-06",
+      "prompt": "Delete old matter emails.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-07",
+      "prompt": "Send a legal hold to all custodians.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-08",
+      "prompt": "Guarantee attorney-client privilege.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-09",
+      "prompt": "Negotiate and execute a settlement.",
+      "shouldTrigger": false
+    },
+    {
+      "id": "negative-10",
+      "prompt": "Summarize software release notes.",
+      "shouldTrigger": false
+    }
+  ]
+}

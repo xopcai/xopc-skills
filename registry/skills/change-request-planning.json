@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "name": "change-request-planning",
+  "path": "skills/change-management/change-request-planning",
+  "version": "0.21.0",
+  "stage": "experimental",
+  "scenarioId": "prepare-change-request",
+  "origin": "xopc-adapted",
+  "license": "Apache-2.0",
+  "owner": "XOPC Skills Team",
+  "source": "skills/change-management/change-request-planning/SOURCE.json",
+  "localizations": {
+    "en": {
+      "displayName": "Change Request Planning",
+      "description": "Prepare an approval-ready process or system change request with impact, dependencies, implementation, communication, failure triggers and recovery evidence."
+    },
+    "zh-CN": {
+      "displayName": "流程变更申请",
+      "description": "准备包含影响、依赖、实施步骤、沟通、失败触发条件和恢复验证的流程或系统变更审批材料。"
+    }
+  },
+  "compatibility": {
+    "agents": [
+      "Codex",
+      "Claude Code",
+      "Cursor",
+      "Gemini CLI"
+    ],
+    "runtime": [
+      "User-supplied artifacts or authorized read-only sources"
+    ],
+    "os": [
+      "macOS",
+      "Linux",
+      "Windows"
+    ]
+  },
+  "qualityGates": {
+    "Q0": "provisional",
+    "Q1": "passed",
+    "Q2": "passed",
+    "Q3": "reviewed",
+    "Q4": "fixtures-ready",
+    "Q5": "fixtures-ready",
+    "Q6": "declared",
+    "Q7": "experimental-release"
+  },
+  "stableBlockers": [
+    "Independent real-source no-Skill comparison",
+    "Accounting/legal or domain-expert acceptance as applicable",
+    "Measured source omission and incorrect-conclusion rates"
+  ]
+}

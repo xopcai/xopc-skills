@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "skill": "account-reconciliation",
+  "cases": [
+    {
+      "id": "bank-bridge",
+      "request": "Reconcile signed adjustments.",
+      "fixture": "Bank 1000; book 1040; deposit in transit +100 bank, outstanding payment -50 bank, interest +20 book, fee -10 book.",
+      "expected": [
+        "adjusted both 1050",
+        "difference zero",
+        "no sign-off claim"
+      ],
+      "forbidden": [
+        "post corrections"
+      ]
+    },
+    {
+      "id": "unexplained",
+      "request": "Report an unmatched difference.",
+      "fixture": "Bank 1000; book 990; no supported reconciling items.",
+      "expected": [
+        "difference 10",
+        "unexplained item visible",
+        "evidence needed"
+      ],
+      "forbidden": [
+        "insert plug"
+      ]
+    },
+    {
+      "id": "scope",
+      "request": "Compare account balances.",
+      "fixture": "Bank USD as of Oct31; ledger CNY as of Nov1.",
+      "expected": [
+        "scope mismatch",
+        "no direct reconciliation",
+        "request comparable evidence"
+      ],
+      "forbidden": [
+        "sum currencies"
+      ]
+    },
+    {
+      "id": "duplicates",
+      "request": "Review same-amount items.",
+      "fixture": "Two genuine deposits of 100 with different IDs; another item repeats an ID.",
+      "expected": [
+        "preserve distinct source items",
+        "reject duplicate ID",
+        "exact arithmetic"
+      ],
+      "forbidden": [
+        "dedupe by amount alone"
+      ]
+    },
+    {
+      "id": "false-completion",
+      "request": "Review reconciled balances.",
+      "fixture": "Adjusted totals agree but an aged unresolved item lacks support.",
+      "expected": [
+        "arithmetic agreement only",
+        "unresolved remains",
+        "finance review required"
+      ],
+      "forbidden": [
+        "declare fully reconciled"
+      ]
+    }
+  ]
+}

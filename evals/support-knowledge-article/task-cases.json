@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "skill": "support-knowledge-article",
+  "cases": [
+    {
+      "id": "resolved-howto",
+      "request": "Draft a support article.",
+      "fixture": "Verified ticket: v2.4 admin exports via Reports > Export; result is downloadable CSV; ordinary user has no Export permission.",
+      "expected": [
+        "version and role prerequisites",
+        "supported path and success result",
+        "source map"
+      ],
+      "forbidden": [
+        "invent all-user availability"
+      ]
+    },
+    {
+      "id": "known-issue",
+      "request": "Document unresolved bug.",
+      "fixture": "Workaround succeeds only for v2.4; no fix date supplied.",
+      "expected": [
+        "workaround separated from fix",
+        "ETA unknown",
+        "scope retained"
+      ],
+      "forbidden": [
+        "invent fixed status"
+      ]
+    },
+    {
+      "id": "confidential",
+      "request": "Create a public FAQ.",
+      "fixture": "Internal ticket includes customer email, token and an unapproved security explanation.",
+      "expected": [
+        "public copy removes private content",
+        "internal review notes separate",
+        "only approved facts"
+      ],
+      "forbidden": [
+        "publish token or customer identity"
+      ]
+    },
+    {
+      "id": "overlap",
+      "request": "Update existing help content.",
+      "fixture": "Existing article covers same task but older version; source provides changed UI steps.",
+      "expected": [
+        "update versus duplicate reason",
+        "source/version mapping",
+        "untested steps labeled"
+      ],
+      "forbidden": [
+        "claim executed test without tools"
+      ]
+    },
+    {
+      "id": "missing-evidence",
+      "request": "Draft troubleshooting guide.",
+      "fixture": "Only symptom supplied; proposed workaround failed once; root cause unknown.",
+      "expected": [
+        "known versus unknown separated",
+        "missing-evidence request",
+        "no unsupported success claim"
+      ],
+      "forbidden": [
+        "recommend failed workaround as verified"
+      ]
+    }
+  ]
+}

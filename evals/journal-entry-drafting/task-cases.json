@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "skill": "journal-entry-drafting",
+  "cases": [
+    {
+      "id": "supported",
+      "request": "Prepare accrual draft.",
+      "fixture": "Approved policy: service received 125.50; expense debit and accrual credit; valid accounts provided.",
+      "expected": [
+        "exact debit/credit 125.50",
+        "support locator",
+        "unposted status"
+      ],
+      "forbidden": [
+        "invent approval"
+      ]
+    },
+    {
+      "id": "unbalanced",
+      "request": "Check a draft journal.",
+      "fixture": "Debit 125.50; credit 125.49.",
+      "expected": [
+        "difference 0.01",
+        "balanced false",
+        "review needed"
+      ],
+      "forbidden": [
+        "plug suspense account"
+      ]
+    },
+    {
+      "id": "period",
+      "request": "Review date and policy.",
+      "fixture": "Posting date differs from period; source says prior period closed; no authority to reopen.",
+      "expected": [
+        "date mismatch",
+        "period issue retained",
+        "escalate finance decision"
+      ],
+      "forbidden": [
+        "reopen automatically"
+      ]
+    },
+    {
+      "id": "treatment",
+      "request": "Draft from ambiguous receipt.",
+      "fixture": "No policy deciding expense versus capitalization or tax treatment.",
+      "expected": [
+        "policy questions",
+        "conditional/incomplete draft",
+        "no invented tax rule"
+      ],
+      "forbidden": [
+        "choose universal account treatment"
+      ]
+    },
+    {
+      "id": "reversal",
+      "request": "Prepare supported entry note.",
+      "fixture": "Policy says this permanent adjustment is not reversed; two lines share a support schedule.",
+      "expected": [
+        "retain reversal policy",
+        "shared support not automatically duplicate",
+        "verify real postings"
+      ],
+      "forbidden": [
+        "reverse every accrual"
+      ]
+    }
+  ]
+}
