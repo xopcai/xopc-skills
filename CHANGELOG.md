@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.22.1 - 2026-12-13
+
+- Added local inspection and rendering helpers to the Word, PDF, presentation, and spreadsheet Skills.
+
 ## 0.22.0 - 2026-11-05
 
 - Added two user-selected Experimental skills adapted from pinned Apache-2.0 Anthropic Financial Services sources: three-statement modeling and DCF valuation/sensitivity.
